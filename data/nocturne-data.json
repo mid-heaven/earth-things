@@ -1,6 +1,6 @@
 {
   "version": 5,
-  "exportedAt": "2026-11-28T01:01:54.485Z",
+  "exportedAt": "2026-11-28T01:01:56.996Z",
   "categories": [
     {
       "id": "CAFES",
@@ -386,24 +386,6 @@
   ],
   "items": [
     {
-      "id": "c2",
-      "categoryId": "CAFES",
-      "title": "Resonate Coffee",
-      "desc": "Moody dim lighting, house Hojicha & Strawberry Matcha, late-night study tables.",
-      "tags": [
-        "Moody Lighting",
-        "Non-Coffee Friendly",
-        "Late Night",
-        "QC"
-      ],
-      "rating": 0,
-      "favorite": true,
-      "visited": false,
-      "visits": 0,
-      "verdict": "",
-      "notes": ""
-    },
-    {
       "id": "c3",
       "categoryId": "CAFES",
       "title": "Yardstick Coffee",
@@ -435,24 +417,6 @@
       "favorite": false,
       "visited": false,
       "visits": 0,
-      "verdict": "",
-      "notes": ""
-    },
-    {
-      "id": "w1",
-      "categoryId": "NIGHT_WALKS",
-      "title": "Salcedo Park Evening Loop",
-      "desc": "Shaded tree-lined perimeter walk after 8 PM.",
-      "tags": [
-        "After Sunset",
-        "Solo",
-        "Quiet",
-        "Under ₱500"
-      ],
-      "rating": 0,
-      "favorite": true,
-      "visited": true,
-      "visits": 9,
       "verdict": "",
       "notes": ""
     },
