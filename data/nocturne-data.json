@@ -1,6 +1,6 @@
 {
   "version": 6,
-  "exportedAt": "2026-11-28T06:22:25.734Z",
+  "exportedAt": "2026-11-28T06:47:17.568Z",
   "categories": [
     {
       "id": "CAFES",
@@ -389,7 +389,7 @@
       "id": "u_1795833063334",
       "categoryId": "MUSIC",
       "title": "choke enough",
-      "desc": "",
+      "desc": "Released on March 14, 2025, Choke Enough is an electronic and pop release by Oklou that blends ambient textures, comfy synth tones, and experimental production.",
       "tags": [],
       "rating": 0,
       "favorite": false,
@@ -401,15 +401,11 @@
       "expectation": 4,
       "reality": 9,
       "notes": "",
-      "rubricScores": [
-        9,
-        4,
-        9
-      ],
-      "reviewedAt": 1795833154266,
+      "reviewedAt": 1795848437562,
       "photoKey": "photo_u_1795833063334",
       "photoFile": "photo_u_1795833063334.jpg",
-      "photoDirty": false
+      "photoDirty": false,
+      "linkLabel": ""
     }
   ],
   "comments": [],
