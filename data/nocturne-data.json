@@ -1,6 +1,6 @@
 {
   "version": 5,
-  "exportedAt": "2026-11-28T01:01:48.829Z",
+  "exportedAt": "2026-11-28T01:01:51.416Z",
   "categories": [
     {
       "id": "CAFES",
@@ -439,23 +439,6 @@
       "notes": ""
     },
     {
-      "id": "m3",
-      "categoryId": "MUSIC",
-      "title": "Lo-Fi Beats to Relax to",
-      "desc": "Smooth chillhop loops with soft tape hiss.",
-      "tags": [
-        "Late Night",
-        "Deep Focus",
-        "Playlist"
-      ],
-      "rating": 0,
-      "favorite": false,
-      "visited": false,
-      "visits": 0,
-      "verdict": "",
-      "notes": ""
-    },
-    {
       "id": "a2",
       "categoryId": "ACTIVITIES",
       "title": "Midnight Solitary Arcade Run",
@@ -486,24 +469,6 @@
       "favorite": true,
       "visited": true,
       "visits": 5,
-      "verdict": "",
-      "notes": ""
-    },
-    {
-      "id": "s2",
-      "categoryId": "FOOD_SPOTS",
-      "title": "Marugame Udon",
-      "desc": "Fast-casual self-serve hot udon and crispy tempura.",
-      "tags": [
-        "₱",
-        "Solo-Friendly",
-        "No-Queue",
-        "QC"
-      ],
-      "rating": 0,
-      "favorite": false,
-      "visited": true,
-      "visits": 4,
       "verdict": "",
       "notes": ""
     },
