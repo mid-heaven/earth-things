@@ -1,6 +1,6 @@
 {
   "version": 5,
-  "exportedAt": "2026-11-28T01:01:41.596Z",
+  "exportedAt": "2026-11-28T01:01:44.095Z",
   "categories": [
     {
       "id": "CAFES",
@@ -525,24 +525,6 @@
       "notes": ""
     },
     {
-      "id": "t1",
-      "categoryId": "CULTURE_THRIFT",
-      "title": "Hub: Make Lab / Escolta",
-      "desc": "Artisan indie pop-ups, vintage vinyl, and heritage coffee.",
-      "tags": [
-        "Thrift/Ukay",
-        "Bookstore",
-        "Manila",
-        "Air-Conditioned"
-      ],
-      "rating": 0,
-      "favorite": true,
-      "visited": true,
-      "visits": 3,
-      "verdict": "",
-      "notes": ""
-    },
-    {
       "id": "w1",
       "categoryId": "NIGHT_WALKS",
       "title": "Salcedo Park Evening Loop",
@@ -589,23 +571,6 @@
       "favorite": false,
       "visited": true,
       "visits": 4,
-      "verdict": "",
-      "notes": ""
-    },
-    {
-      "id": "mr1",
-      "categoryId": "MICRO_REWARDS",
-      "title": "Iced Sea Salt Latte Treat",
-      "desc": "Reward yourself after a deep focus sprint.",
-      "tags": [
-        "Under ₱300",
-        "Sweet/Drink",
-        "Guilt-Free"
-      ],
-      "rating": 0,
-      "favorite": true,
-      "visited": true,
-      "visits": 5,
       "verdict": "",
       "notes": ""
     }
