@@ -1,6 +1,6 @@
 {
   "version": 5,
-  "exportedAt": "2026-11-28T01:01:56.996Z",
+  "exportedAt": "2026-11-28T01:01:59.680Z",
   "categories": [
     {
       "id": "CAFES",
@@ -417,22 +417,6 @@
       "favorite": false,
       "visited": false,
       "visits": 0,
-      "verdict": "",
-      "notes": ""
-    },
-    {
-      "id": "sp1",
-      "categoryId": "SOCIAL_PINGS",
-      "title": "Send a Rare Song Rec",
-      "desc": "Text a friend a track you loved this week.",
-      "tags": [
-        "Quick Text",
-        "Send a Link/Rec"
-      ],
-      "rating": 0,
-      "favorite": false,
-      "visited": true,
-      "visits": 4,
       "verdict": "",
       "notes": ""
     }
