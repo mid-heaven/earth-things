@@ -8,83 +8,91 @@
 
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-  <title>NOCTURNE BOARD // Calm Decision Matrix</title>
+  <title>NOCTURNE BOARD // Decision Matrix</title>
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
 
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 
-  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&family=Silkscreen:wght@400;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Silkscreen:wght@400;700&display=swap" rel="stylesheet" />
 
   <style>
 
     /* =========================================================================
 
-       NOCTURNE BOARD — MUTED MINIMALIST DESIGN SYSTEM (DARK & DAYLIGHT)
+       NOCTURNE BOARD — ORIGINAL OBSIDIAN & ACID LIME DESIGN SYSTEM
 
        ========================================================================= */
 
     :root {
 
-      /* Dark Mode: Warm Matte Stone + Eucalyptus Sage + Misty Slate */
+      /* Signature Nocturne Obsidian Dark Surfaces */
 
-      --bg-base: #151615;
+      --bg-base: #0b0b0c;
 
-      --bg-surface: #1b1d1c;
+      --bg-surface: #121216;
 
-      --bg-elevated: #222523;
+      --bg-elevated: #18181f;
 
-      --bg-hover: #2a2e2b;
+      --bg-hover: #21212b;
 
-      --bg-inset: #111211;
-
-
-
-      --border-subtle: #2c302d;
-
-      --border-strong: #3e4440;
+      --bg-inset: #08080a;
 
 
 
-      --text-primary: #d8dad6;
+      --border-subtle: #262630;
 
-      --text-secondary: #a1a6a0;
-
-      --text-muted: #767c76;
+      --border-strong: #3a3a48;
 
 
 
-      --acid: #8d9e84;
+      --text-primary: #eef0f4;
 
-      --acid-hover: #9fb096;
+      --text-secondary: #a1a7b3;
 
-      --acid-soft: rgba(141, 158, 132, 0.16);
-
-      --acid-ink: #121512;
+      --text-muted: #7c828f;
 
 
 
-      --cyan: #83959f;
+      /* Signature Nocturne Accents */
 
-      --cyan-soft: rgba(131, 149, 159, 0.16);
+      --acid: #c8f542;
+
+      --acid-hover: #d8fb6b;
+
+      --acid-soft: rgba(200, 245, 66, 0.14);
+
+      --acid-ink: #0b0b0c;
 
 
 
-      --coral: #b38986;
+      --cyan: #38bdf8;
 
-      --coral-soft: rgba(179, 137, 134, 0.16);
+      --cyan-soft: rgba(56, 189, 248, 0.14);
 
 
 
-      --gold: #bfa988;
+      --coral: #ff5c6c;
 
-      --gold-soft: rgba(191, 169, 136, 0.16);
+      --coral-soft: rgba(255, 92, 108, 0.14);
+
+
+
+      --gold: #facc15;
+
+      --gold-soft: rgba(250, 204, 21, 0.14);
+
+
+
+      --violet: #a855f7;
+
+      --violet-soft: rgba(168, 85, 247, 0.14);
 
 
 
       --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
 
-      --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+      --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
 
       --font-pixel: 'Silkscreen', monospace;
 
@@ -102,11 +110,11 @@
 
 
 
-      --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.22);
+      --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.28);
 
-      --shadow-md: 0 12px 32px rgba(0, 0, 0, 0.36);
+      --shadow-md: 0 12px 32px rgba(0, 0, 0, 0.48);
 
-      --shadow-acid: 0 0 0 1px rgba(141, 158, 132, 0.38), 0 8px 22px rgba(0, 0, 0, 0.25);
+      --shadow-acid: 0 0 0 1px rgba(200, 245, 66, 0.38), 0 8px 24px rgba(200, 245, 66, 0.15);
 
       --transition: 160ms cubic-bezier(0.2, 0.8, 0.2, 1);
 
@@ -116,67 +124,73 @@
 
     [data-theme="light"] {
 
-      /* Daylight Mode: Warm Linen + Unbleached Paper + Soft Moss & Fjord */
+      /* Crisp High-Contrast Daylight Theme */
 
-      --bg-base: #f5f3ef;
+      --bg-base: #f5f7fa;
 
-      --bg-surface: #fbfaf7;
+      --bg-surface: #ffffff;
 
-      --bg-elevated: #efece5;
+      --bg-elevated: #eef1f6;
 
-      --bg-hover: #e6e2d9;
+      --bg-hover: #e4e8f0;
 
-      --bg-inset: #ece8e0;
-
-
-
-      --border-subtle: #ded9cf;
-
-      --border-strong: #c6bfb3;
+      --bg-inset: #f2f4f8;
 
 
 
-      --text-primary: #2a2d2a;
+      --border-subtle: #dce2eb;
 
-      --text-secondary: #585e57;
-
-      --text-muted: #7c827b;
+      --border-strong: #bfc8d6;
 
 
 
-      --acid: #5f7358;
+      --text-primary: #11141a;
 
-      --acid-hover: #4f6149;
+      --text-secondary: #4a5568;
 
-      --acid-soft: rgba(95, 115, 88, 0.13);
-
-      --acid-ink: #fbfaf7;
+      --text-muted: #687487;
 
 
 
-      --cyan: #587280;
+      --acid: #588200;
 
-      --cyan-soft: rgba(88, 114, 128, 0.13);
+      --acid-hover: #496c00;
 
+      --acid-soft: rgba(88, 130, 0, 0.12);
 
-
-      --coral: #996662;
-
-      --coral-soft: rgba(153, 102, 98, 0.13);
+      --acid-ink: #ffffff;
 
 
 
-      --gold: #947b56;
+      --cyan: #0284c7;
 
-      --gold-soft: rgba(148, 123, 86, 0.13);
+      --cyan-soft: rgba(2, 132, 199, 0.12);
 
 
 
-      --shadow-sm: 0 2px 8px rgba(42, 45, 42, 0.05);
+      --coral: #dc2646;
 
-      --shadow-md: 0 12px 28px rgba(42, 45, 42, 0.1);
+      --coral-soft: rgba(220, 38, 70, 0.11);
 
-      --shadow-acid: 0 0 0 1px rgba(95, 115, 88, 0.32), 0 8px 20px rgba(95, 115, 88, 0.1);
+
+
+      --gold: #b45309;
+
+      --gold-soft: rgba(180, 83, 9, 0.12);
+
+
+
+      --violet: #6d28d9;
+
+      --violet-soft: rgba(109, 40, 217, 0.11);
+
+
+
+      --shadow-sm: 0 1px 4px rgba(15, 23, 42, 0.06);
+
+      --shadow-md: 0 10px 26px rgba(15, 23, 42, 0.11);
+
+      --shadow-acid: 0 0 0 1px rgba(88, 130, 0, 0.32), 0 8px 20px rgba(88, 130, 0, 0.12);
 
     }
 
@@ -198,13 +212,13 @@
 
       font-family: var(--font-sans);
 
-      line-height: 1.5;
+      line-height: 1.55;
 
       -webkit-font-smoothing: antialiased;
 
       overflow-x: hidden;
 
-      transition: background-color 200ms ease, color 200ms ease;
+      transition: background-color 180ms ease, color 180ms ease;
 
     }
 
@@ -230,9 +244,9 @@
 
         rgba(0, 0, 0, 0) 2px,
 
-        rgba(0, 0, 0, 0.12) 2px,
+        rgba(0, 0, 0, 0.16) 2px,
 
-        rgba(0, 0, 0, 0.12) 4px
+        rgba(0, 0, 0, 0.16) 4px
 
       );
 
@@ -240,13 +254,15 @@
 
 
 
-    h1, h2, h3, h4 { margin: 0; color: var(--text-primary); line-height: 1.25; }
+    h1, h2, h3, h4 { margin: 0; color: var(--text-primary); line-height: 1.25; letter-spacing: -0.02em; }
 
     p { margin: 0; }
 
     a { color: var(--cyan); text-decoration: none; }
 
     a:hover { text-decoration: underline; }
+
+    :focus-visible { outline: 2px solid var(--acid); outline-offset: 2px; }
 
     .hidden { display: none !important; }
 
@@ -270,7 +286,7 @@
 
       border: 1px solid var(--border-strong);
 
-      color: var(--text-primary);
+      color: var(--acid);
 
     }
 
@@ -294,7 +310,7 @@
 
       position: relative;
 
-      height: 172px;
+      height: 176px;
 
       overflow: hidden;
 
@@ -356,15 +372,17 @@
 
       gap: 8px;
 
-      padding: 5px 10px;
+      padding: 5px 11px;
 
       border-radius: var(--radius-sm);
 
-      background: rgba(21, 22, 21, 0.74);
+      background: rgba(11, 11, 12, 0.8);
 
-      border: 1px solid var(--border-strong);
+      border: 1px solid var(--acid);
 
-      backdrop-filter: blur(8px);
+      box-shadow: 0 0 12px rgba(200, 245, 66, 0.14);
+
+      backdrop-filter: blur(10px);
 
       color: var(--text-primary);
 
@@ -372,7 +390,9 @@
 
     [data-theme="light"] .brand-badge {
 
-      background: rgba(251, 250, 247, 0.84);
+      background: rgba(255, 255, 255, 0.9);
+
+      box-shadow: var(--shadow-sm);
 
     }
 
@@ -406,7 +426,7 @@
 
       border: 1px solid var(--border-strong);
 
-      background: rgba(21, 22, 21, 0.76);
+      background: rgba(18, 18, 22, 0.82);
 
       color: var(--text-primary);
 
@@ -418,17 +438,17 @@
 
       cursor: pointer;
 
-      backdrop-filter: blur(8px);
+      backdrop-filter: blur(10px);
 
-      transition: background-color var(--transition), border-color var(--transition);
+      transition: background-color var(--transition), border-color var(--transition), transform 80ms ease;
 
     }
 
-    [data-theme="light"] .hud-btn { background: rgba(251, 250, 247, 0.86); }
+    [data-theme="light"] .hud-btn { background: rgba(255, 255, 255, 0.9); }
 
     .hud-btn:hover { border-color: var(--acid); background: var(--bg-elevated); }
 
-    .hud-btn.is-on { border-color: var(--acid); color: var(--acid); }
+    .hud-btn.is-on { border-color: var(--acid); color: var(--acid); background: rgba(200, 245, 66, 0.12); }
 
 
 
@@ -440,7 +460,7 @@
 
       max-width: 1280px;
 
-      margin: 2px auto 0;
+      margin: 4px auto 0;
 
       padding: 0 14px 10px;
 
@@ -458,35 +478,35 @@
 
     .hoot-avatar {
 
-      width: 58px;
+      width: 60px;
 
-      height: 58px;
+      height: 60px;
 
       flex-shrink: 0;
 
       cursor: pointer;
 
-      filter: drop-shadow(0 4px 10px rgba(0, 0, 0, 0.3));
+      filter: drop-shadow(0 4px 12px rgba(0, 0, 0, 0.45));
 
       transition: transform 160ms ease;
 
     }
 
-    .hoot-avatar:hover { transform: translateY(-2px) scale(1.04); }
+    .hoot-avatar:hover { transform: translateY(-3px) scale(1.06); }
 
     .hoot-bubble {
 
-      max-width: 560px;
+      max-width: 580px;
 
-      padding: 8px 13px;
+      padding: 8px 14px;
 
       border-radius: 12px 12px 12px 4px;
 
-      background: rgba(27, 29, 28, 0.88);
+      background: rgba(18, 18, 22, 0.88);
 
       border: 1px solid var(--border-strong);
 
-      backdrop-filter: blur(8px);
+      backdrop-filter: blur(10px);
 
       box-shadow: var(--shadow-sm);
 
@@ -494,7 +514,7 @@
 
     [data-theme="light"] .hoot-bubble {
 
-      background: rgba(251, 250, 247, 0.92);
+      background: rgba(255, 255, 255, 0.94);
 
     }
 
@@ -518,7 +538,7 @@
 
       font-family: var(--font-owl);
 
-      font-size: 0.88rem;
+      font-size: 0.9rem;
 
       color: var(--text-primary);
 
@@ -574,11 +594,19 @@
 
       z-index: 45;
 
-      background: linear-gradient(90deg, var(--acid-soft), var(--bg-surface) 60%);
+      background: linear-gradient(90deg, var(--acid-soft), rgba(18, 18, 22, 0.95) 60%);
 
-      border-bottom: 1px solid var(--acid);
+      border-bottom: 2px solid var(--acid);
 
-      backdrop-filter: blur(10px);
+      box-shadow: var(--shadow-acid);
+
+      backdrop-filter: blur(12px);
+
+    }
+
+    [data-theme="light"] .lock-hud {
+
+      background: linear-gradient(90deg, var(--acid-soft), rgba(255, 255, 255, 0.96) 60%);
 
     }
 
@@ -660,7 +688,7 @@
 
       gap: 5px;
 
-      padding: 5px 11px;
+      padding: 5px 12px;
 
       border-radius: var(--radius-pill);
 
@@ -682,7 +710,7 @@
 
     }
 
-    .cat-pill:hover { border-color: var(--border-strong); color: var(--text-primary); }
+    .cat-pill:hover { border-color: var(--acid); color: var(--text-primary); }
 
     .cat-pill.is-active {
 
@@ -692,7 +720,7 @@
 
       color: var(--acid-ink);
 
-      font-weight: 600;
+      font-weight: 700;
 
     }
 
@@ -776,11 +804,11 @@
 
     .btn--cyan { background: var(--cyan-soft); border-color: var(--cyan); color: var(--cyan); }
 
-    .btn--cyan:hover { background: var(--cyan); color: var(--acid-ink); }
+    .btn--cyan:hover { background: var(--cyan); color: #0b0b0c; }
 
     .btn--danger { background: var(--coral-soft); border-color: var(--coral); color: var(--coral); }
 
-    .btn--danger:hover { background: var(--coral); color: #fbfaf7; }
+    .btn--danger:hover { background: var(--coral); color: #ffffff; }
 
     .btn--ghost { background: transparent; border-color: transparent; color: var(--text-secondary); }
 
@@ -852,11 +880,19 @@
 
       font-size: 0.84rem;
 
-      transition: border-color var(--transition);
+      transition: border-color var(--transition), box-shadow var(--transition);
 
     }
 
-    .input:focus, .select:focus, .textarea:focus { outline: none; border-color: var(--acid); }
+    .input:focus, .select:focus, .textarea:focus {
+
+      outline: none;
+
+      border-color: var(--cyan);
+
+      box-shadow: 0 0 0 3px var(--cyan-soft);
+
+    }
 
     .textarea { resize: vertical; }
 
@@ -928,7 +964,7 @@
 
     }
 
-    .tab-btn.is-active { background: var(--acid); color: var(--acid-ink); }
+    .tab-btn.is-active { background: var(--acid); color: var(--acid-ink); font-weight: 700; }
 
 
 
@@ -974,7 +1010,7 @@
 
     .pulse-card {
 
-      background: linear-gradient(135deg, var(--acid-soft), var(--bg-surface) 75%);
+      background: linear-gradient(135deg, var(--acid-soft), var(--bg-surface) 72%);
 
       border-color: var(--border-strong);
 
@@ -1002,11 +1038,13 @@
 
     }
 
+    .energy-btn:hover { border-color: var(--acid); color: var(--text-primary); }
+
     .energy-btn.is-active { background: var(--acid); border-color: var(--acid); color: var(--acid-ink); }
 
 
 
-    /* Faceted Filter Stack (Unrestricted clean expansion) */
+    /* Faceted Filter Stack */
 
     .facet-stack {
 
@@ -1168,7 +1206,7 @@
 
 
 
-    /* Active Filter Bar & Zero Match Recovery */
+    /* Active Filter Bar */
 
     .active-bar {
 
@@ -1236,7 +1274,7 @@
 
       border: 1px solid var(--border-strong);
 
-      background: linear-gradient(180deg, var(--bg-elevated), var(--bg-surface) 60%);
+      background: linear-gradient(135deg, var(--bg-surface) 0%, var(--bg-elevated) 100%);
 
     }
 
@@ -1244,7 +1282,7 @@
 
       border: 2px dashed var(--cyan);
 
-      background: linear-gradient(180deg, var(--cyan-soft), var(--bg-surface) 55%);
+      background: linear-gradient(180deg, var(--cyan-soft), var(--bg-surface) 50%);
 
     }
 
@@ -1254,7 +1292,7 @@
 
       box-shadow: var(--shadow-acid);
 
-      background: linear-gradient(180deg, var(--acid-soft), var(--bg-surface) 55%);
+      background: linear-gradient(180deg, var(--acid-soft), var(--bg-surface) 50%);
 
     }
 
@@ -1392,11 +1430,11 @@
 
       gap: 10px;
 
-      transition: border-color var(--transition), transform var(--transition);
+      transition: border-color var(--transition), transform var(--transition), box-shadow var(--transition);
 
     }
 
-    .entry-card:hover { border-color: var(--border-strong); transform: translateY(-1px); }
+    .entry-card:hover { border-color: var(--border-strong); transform: translateY(-2px); box-shadow: var(--shadow-sm); }
 
     .entry-card.is-locked { border: 2px solid var(--acid); box-shadow: var(--shadow-acid); }
 
@@ -1670,9 +1708,9 @@
 
       z-index: 70;
 
-      background: rgba(0, 0, 0, 0.55);
+      background: rgba(0, 0, 0, 0.6);
 
-      backdrop-filter: blur(3px);
+      backdrop-filter: blur(4px);
 
     }
 
@@ -1740,7 +1778,7 @@
 
       z-index: 80;
 
-      background: rgba(0, 0, 0, 0.62);
+      background: rgba(0, 0, 0, 0.68);
 
       backdrop-filter: blur(4px);
 
@@ -1952,7 +1990,9 @@
 
       z-index: 60;
 
-      background: var(--bg-surface);
+      background: rgba(11, 11, 12, 0.95);
+
+      backdrop-filter: blur(12px);
 
       border-top: 1px solid var(--border-subtle);
 
@@ -1961,6 +2001,8 @@
       justify-content: space-around;
 
     }
+
+    [data-theme="light"] .mobile-dock { background: rgba(255, 255, 255, 0.95); }
 
     .dock-btn {
 
@@ -2072,12 +2114,14 @@
 
       .hide-xs { display: none; }
 
-      .village-header { height: 156px; }
+      .village-header { height: 158px; }
 
     }
 
   </style>
-  <body>
+
+</head>
+<body>
 
 
 
@@ -3802,7 +3846,7 @@
 
 
   <div id="toast-rack" class="toast-rack" aria-live="polite"></div>
-      <script>
+    <script>
 
     "use strict";
 
@@ -4220,7 +4264,7 @@
 
               const ctx = c.getContext("2d");
 
-              ctx.fillStyle = "#111211";
+              ctx.fillStyle = "#0b0b0c";
 
               ctx.fillRect(0, 0, width, height);
 
@@ -4278,13 +4322,41 @@
 
     /* ========================================================================
 
-       3. UTILITIES, ACCESS CONTROL, PASSWORD HASHING & AUDIO
+       3. UTILITIES, RELIABLE DOWNLOAD HELPER, ACCESS CONTROL & AUDIO
 
        ======================================================================== */
 
     function esc(str) {
 
       return String(str ?? "").replace(/[&<>"']/g, m => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[m]));
+
+    }
+
+
+
+    function triggerBlobDownload(blob, filename) {
+
+      const url = URL.createObjectURL(blob);
+
+      const a = document.createElement("a");
+
+      a.href = url;
+
+      a.download = filename;
+
+      a.rel = "noopener";
+
+      a.style.display = "none";
+
+      document.body.appendChild(a);
+
+      a.click();
+
+      setTimeout(() => a.remove(), 250);
+
+      setTimeout(() => URL.revokeObjectURL(url), 60000);
+
+      return url;
 
     }
 
@@ -4708,7 +4780,7 @@
 
     /* ========================================================================
 
-       4. PIXEL VILLAGE SCENE, MAYOR HOOT & THEME
+       4. ORIGINAL NOCTURNE PIXEL VILLAGE SCENE, MAYOR HOOT & THEME
 
        ======================================================================== */
 
@@ -4718,7 +4790,7 @@
 
       "Low energy? Tap 🪫 Low on the left for gentle, zero-friction ideas.",
 
-      "Locking in one quiet choice beats scrolling through twenty options.",
+      "Locking in one crisp choice beats scrolling through twenty options.",
 
       "Upload a photo in Scrapbook and it becomes that card's thumbnail automatically.",
 
@@ -4728,7 +4800,7 @@
 
 
 
-    function setHoot(text, mood = "Calm") {
+    function setHoot(text, mood = "Cozy") {
 
       const s = document.getElementById("hoot-speech");
 
@@ -4748,7 +4820,7 @@
 
       const tip = HOOT_TIPS[Math.floor(Math.random() * HOOT_TIPS.length)];
 
-      setHoot(tip, state.theme === "light" ? "Sunny" : "Cozy");
+      setHoot(tip, state.theme === "light" ? "Sunny" : "Nocturnal");
 
     }
 
@@ -4758,39 +4830,51 @@
 
       const light = state.theme === "light";
 
-      const body = light ? "#8a7560" : "#5e635b";
+      const body = light ? "#7c5338" : "#6b4730";
 
-      const belly = light ? "#ebe4d8" : "#c7cbc3";
+      const wing = light ? "#5e3d28" : "#4e3322";
 
-      const beak = "#bfa988";
+      const belly = "#f6ecd9";
+
+      const eyeGlow = light ? "#f59e0b" : "#facc15";
+
+      const hat = light ? "#1e293b" : "#18181f";
+
+      const band = light ? "#588200" : "#c8f542";
 
       const el = document.getElementById("hoot-avatar");
 
       if (!el) return;
 
-      el.innerHTML = `<svg viewBox="0 0 32 32" width="58" height="58" shape-rendering="crispEdges">
+      el.innerHTML = `<svg viewBox="0 0 36 36" width="60" height="60" shape-rendering="crispEdges">
 
-        <rect x="8" y="6" width="16" height="20" rx="4" fill="${body}"/>
+        <rect x="11" y="2" width="14" height="5" fill="${hat}"/>
 
-        <rect x="7" y="4" width="4" height="4" fill="${body}"/>
+        <rect x="8" y="6" width="20" height="2" fill="${hat}"/>
 
-        <rect x="21" y="4" width="4" height="4" fill="${body}"/>
+        <rect x="11" y="5" width="14" height="1.5" fill="${band}"/>
 
-        <rect x="11" y="14" width="10" height="10" rx="3" fill="${belly}"/>
+        <rect x="9" y="8" width="18" height="21" rx="4" fill="${body}"/>
 
-        <circle cx="12.5" cy="12" r="2.6" fill="#fbfaf7"/>
+        <rect x="7" y="14" width="3" height="11" rx="1" fill="${wing}"/>
 
-        <circle cx="19.5" cy="12" r="2.6" fill="#fbfaf7"/>
+        <rect x="26" y="14" width="3" height="11" rx="1" fill="${wing}"/>
 
-        <rect x="12" y="11.5" width="1.5" height="1.5" fill="#151615"/>
+        <rect x="12" y="17" width="12" height="11" rx="3" fill="${belly}"/>
 
-        <rect x="19" y="11.5" width="1.5" height="1.5" fill="#151615"/>
+        <circle cx="14" cy="14" r="3.1" fill="${eyeGlow}"/>
 
-        <polygon points="15,13 17,13 16,16" fill="${beak}"/>
+        <circle cx="22" cy="14" r="3.1" fill="${eyeGlow}"/>
 
-        <rect x="11" y="26" width="3" height="2" fill="${beak}"/>
+        <rect x="13.2" y="13.2" width="1.8" height="1.8" fill="#0b0b0c"/>
 
-        <rect x="18" y="26" width="3" height="2" fill="${beak}"/>
+        <rect x="21.2" y="13.2" width="1.8" height="1.8" fill="#0b0b0c"/>
+
+        <polygon points="16.5,15.5 19.5,15.5 18,18.8" fill="#f59e0b"/>
+
+        <rect x="12" y="29" width="4" height="2.5" fill="#f59e0b"/>
+
+        <rect x="20" y="29" width="4" height="2.5" fill="#f59e0b"/>
 
       </svg>`;
 
@@ -4810,9 +4894,11 @@
 
       const ctx = canvas.getContext("2d");
 
-      const stars = Array.from({ length: 42 }, () => ({ x: Math.random(), y: Math.random() * 0.55, r: Math.random() * 1.6 + 0.6, p: Math.random() * 6 }));
+      const stars = Array.from({ length: 55 }, () => ({ x: Math.random(), y: Math.random() * 0.56, r: Math.random() * 1.8 + 0.6, p: Math.random() * 6 }));
 
-      const clouds = Array.from({ length: 5 }, (_, i) => ({ x: i * 0.24, y: 0.14 + (i % 3) * 0.09, w: 70 + i * 16, sp: 0.00008 + i * 0.00002 }));
+      const fireflies = Array.from({ length: 14 }, () => ({ x: Math.random(), y: 0.45 + Math.random() * 0.45, sp: 0.00025 + Math.random() * 0.0003, p: Math.random() * 6 }));
+
+      const clouds = Array.from({ length: 5 }, (_, i) => ({ x: i * 0.24, y: 0.14 + (i % 3) * 0.09, w: 72 + i * 16, sp: 0.00009 + i * 0.00002 }));
 
 
 
@@ -4820,7 +4906,7 @@
 
         const w = canvas.width = canvas.offsetWidth || 900;
 
-        const h = canvas.height = canvas.offsetHeight || 172;
+        const h = canvas.height = canvas.offsetHeight || 176;
 
         const light = state.theme === "light";
 
@@ -4830,11 +4916,11 @@
 
         if (light) {
 
-          grad.addColorStop(0, "#dbe3e5"); grad.addColorStop(1, "#f2eee6");
+          grad.addColorStop(0, "#7dd3fc"); grad.addColorStop(1, "#e0f2fe");
 
         } else {
 
-          grad.addColorStop(0, "#121514"); grad.addColorStop(1, "#1e2320");
+          grad.addColorStop(0, "#07070c"); grad.addColorStop(0.65, "#111322"); grad.addColorStop(1, "#181b2c");
 
         }
 
@@ -4846,11 +4932,15 @@
 
         if (light) {
 
-          ctx.fillStyle = "#e6d8b5";
+          ctx.fillStyle = "rgba(253, 224, 71, 0.3)";
 
-          ctx.beginPath(); ctx.arc(w * 0.84, h * 0.28, 20, 0, Math.PI * 2); ctx.fill();
+          ctx.beginPath(); ctx.arc(w * 0.85, h * 0.27, 29, 0, Math.PI * 2); ctx.fill();
 
-          ctx.fillStyle = "rgba(255,255,255,0.65)";
+          ctx.fillStyle = "#fde047";
+
+          ctx.beginPath(); ctx.arc(w * 0.85, h * 0.27, 19, 0, Math.PI * 2); ctx.fill();
+
+          ctx.fillStyle = "rgba(255,255,255,0.85)";
 
           clouds.forEach(c => {
 
@@ -4864,15 +4954,19 @@
 
         } else {
 
-          ctx.fillStyle = "#d9d4c2";
+          ctx.fillStyle = "rgba(250, 204, 21, 0.14)";
 
-          ctx.beginPath(); ctx.arc(w * 0.85, h * 0.27, 15, 0, Math.PI * 2); ctx.fill();
+          ctx.beginPath(); ctx.arc(w * 0.85, h * 0.27, 28, 0, Math.PI * 2); ctx.fill();
+
+          ctx.fillStyle = "#fef08a";
+
+          ctx.beginPath(); ctx.arc(w * 0.85, h * 0.27, 16, 0, Math.PI * 2); ctx.fill();
 
           stars.forEach(s => {
 
-            const a = 0.35 + 0.55 * Math.abs(Math.sin(t * 0.001 + s.p));
+            const a = 0.35 + 0.65 * Math.abs(Math.sin(t * 0.0014 + s.p));
 
-            ctx.fillStyle = `rgba(220,226,216,${a.toFixed(2)})`;
+            ctx.fillStyle = `rgba(238,240,244,${a.toFixed(2)})`;
 
             ctx.fillRect(s.x * w, s.y * h, s.r, s.r);
 
@@ -4882,31 +4976,29 @@
 
 
 
-        // Distant hills
+        // Rolling hills
 
-        ctx.fillStyle = light ? "#cfd6cb" : "#1a1f1c";
+        ctx.fillStyle = light ? "#86efac" : "#121521";
 
         ctx.beginPath();
 
         ctx.moveTo(0, h);
 
-        for (let x = 0; x <= w; x += 40) {
-
-          ctx.lineTo(x, h * 0.72 + Math.sin(x * 0.008) * 14);
-
-        }
+        for (let x = 0; x <= w; x += 36) ctx.lineTo(x, h * 0.72 + Math.sin(x * 0.008) * 14);
 
         ctx.lineTo(w, h); ctx.closePath(); ctx.fill();
 
 
 
-        // Cozy pixel cottages
+        // Cozy pixel cottages with warm glowing windows
 
-        const houseColors = light ? ["#c4beb2", "#b8c0b4", "#cfc4b6"] : ["#232825", "#272c29", "#1f2422"];
+        const houseColors = light ? ["#ffffff", "#f1f5f9", "#fef3c7"] : ["#171925", "#1c1f2e", "#141621"];
+
+        const roofColors = light ? ["#64748b", "#475569", "#0284c7"] : ["#262a3d", "#2e324a", "#1f2336"];
 
         for (let i = 0; i < Math.ceil(w / 145); i++) {
 
-          const hx = 90 + i * 145, hw = 44 + (i % 3) * 12, hh = 34 + (i % 2) * 14;
+          const hx = 90 + i * 145, hw = 46 + (i % 3) * 12, hh = 34 + (i % 2) * 14;
 
           const hy = h - hh - 10;
 
@@ -4914,15 +5006,15 @@
 
           ctx.fillRect(hx, hy, hw, hh);
 
-          ctx.fillStyle = light ? "#9b9387" : "#2f3631";
+          ctx.fillStyle = roofColors[i % roofColors.length];
 
-          ctx.beginPath(); ctx.moveTo(hx - 4, hy); ctx.lineTo(hx + hw / 2, hy - 14); ctx.lineTo(hx + hw + 4, hy); ctx.closePath(); ctx.fill();
+          ctx.beginPath(); ctx.moveTo(hx - 5, hy); ctx.lineTo(hx + hw / 2, hy - 15); ctx.lineTo(hx + hw + 5, hy); ctx.closePath(); ctx.fill();
 
-          ctx.fillStyle = light ? "#7d8e96" : "#bfa988";
+          ctx.fillStyle = light ? "#38bdf8" : (i % 3 === 0 ? "#38bdf8" : "#facc15");
 
-          ctx.fillRect(hx + 8, hy + 10, 7, 8);
+          ctx.fillRect(hx + 8, hy + 10, 7, 9);
 
-          ctx.fillRect(hx + hw - 15, hy + 10, 7, 8);
+          ctx.fillRect(hx + hw - 15, hy + 10, 7, 9);
 
         }
 
@@ -4930,9 +5022,31 @@
 
         // Ground strip
 
-        ctx.fillStyle = light ? "#b9c4b3" : "#161a17";
+        ctx.fillStyle = light ? "#4ade80" : "#0d0f17";
 
         ctx.fillRect(0, h - 12, w, 12);
+
+
+
+        // Floating Acid-Lime Fireflies at night
+
+        if (!light) {
+
+          fireflies.forEach(f => {
+
+            f.x = (f.x + f.sp) % 1;
+
+            const fx = f.x * w, fy = f.y * h + Math.sin(t * 0.002 + f.p) * 8;
+
+            const a = 0.35 + 0.65 * Math.abs(Math.sin(t * 0.003 + f.p));
+
+            ctx.fillStyle = `rgba(200, 245, 66, ${a.toFixed(2)})`;
+
+            ctx.fillRect(fx, fy, 2.5, 2.5);
+
+          });
+
+        }
 
 
 
@@ -5800,7 +5914,7 @@
 
       state.top3Candidates = copy.slice(0, Math.min(3, copy.length));
 
-      setHoot("Here are 3 calm contenders side-by-side. Pick the one that feels right!", "Compare");
+      setHoot("Here are 3 contenders side-by-side. Pick the one that feels right!", "Compare");
 
       renderHero(true);
 
@@ -7140,23 +7254,23 @@
 
       const light = state.theme === "light";
 
-      ctx.fillStyle = light ? "#f5f3ef" : "#151615"; ctx.fillRect(0, 0, 900, 500);
+      ctx.fillStyle = light ? "#f5f7fa" : "#0b0b0c"; ctx.fillRect(0, 0, 900, 500);
 
-      ctx.strokeStyle = light ? "#5f7358" : "#8d9e84"; ctx.lineWidth = 6; ctx.strokeRect(24, 24, 852, 452);
+      ctx.strokeStyle = light ? "#588200" : "#c8f542"; ctx.lineWidth = 6; ctx.strokeRect(24, 24, 852, 452);
 
-      ctx.fillStyle = light ? "#5f7358" : "#8d9e84"; ctx.font = "bold 20px monospace";
+      ctx.fillStyle = light ? "#588200" : "#c8f542"; ctx.font = "bold 20px monospace";
 
       ctx.fillText("NOCTURNE BOARD // FIELD REVIEW", 56, 76);
 
-      ctx.fillStyle = light ? "#2a2d2a" : "#d8dad6"; ctx.font = "bold 36px sans-serif";
+      ctx.fillStyle = light ? "#11141a" : "#eef0f4"; ctx.font = "bold 36px sans-serif";
 
       ctx.fillText(document.getElementById("j-edit-title").value || it.title, 56, 136);
 
-      ctx.fillStyle = light ? "#947b56" : "#bfa988"; ctx.font = "28px sans-serif";
+      ctx.fillStyle = light ? "#b45309" : "#facc15"; ctx.font = "28px sans-serif";
 
       ctx.fillText("★".repeat(state.editingRating) + "☆".repeat(5 - state.editingRating) + "   " + (document.getElementById("j-verdict").value || ""), 56, 186);
 
-      ctx.fillStyle = light ? "#585e57" : "#a1a6a0"; ctx.font = "22px sans-serif";
+      ctx.fillStyle = light ? "#4a5568" : "#a1a7b3"; ctx.font = "22px sans-serif";
 
       const words = (document.getElementById("j-notes").value || it.desc || "Logged on Nocturne Board.").split(" ");
 
@@ -7172,15 +7286,13 @@
 
       ctx.fillText(line, 56, y);
 
-      const a = document.createElement("a");
+      c.toBlob((blob) => {
 
-      a.href = c.toDataURL("image/png");
+        if (blob) triggerBlobDownload(blob, `${(it.title || "review").toLowerCase().replace(/[^a-z0-9]+/g, "-")}.png`);
 
-      a.download = `${(it.title || "review").toLowerCase().replace(/[^a-z0-9]+/g, "-")}.png`;
+        showToast("🖼️ Exported Review Card PNG!");
 
-      a.click();
-
-      showToast("🖼️ Exported Review Card PNG!");
+      }, "image/png");
 
     }
 
@@ -8472,7 +8584,7 @@
 
 
 
-    /* Roulette Wheel */
+    /* Roulette Wheel (Signature Nocturne Palette) */
 
     function openWheelModal() {
 
@@ -8512,7 +8624,7 @@
 
       const slice = (Math.PI * 2) / items.length;
 
-      const palette = ["#8d9e84", "#83959f", "#bfa988", "#b38986", "#6c7a6e"];
+      const palette = ["#c8f542", "#38bdf8", "#facc15", "#ff5c6c", "#a855f7"];
 
 
 
@@ -8524,13 +8636,13 @@
 
         ctx.fillStyle = palette[i % palette.length]; ctx.fill();
 
-        ctx.strokeStyle = "#151615"; ctx.lineWidth = 2; ctx.stroke();
+        ctx.strokeStyle = "#0b0b0c"; ctx.lineWidth = 2; ctx.stroke();
 
 
 
         ctx.save(); ctx.translate(w / 2, h / 2); ctx.rotate(a0 + slice / 2);
 
-        ctx.fillStyle = "#121512"; ctx.font = "bold 11px sans-serif"; ctx.textAlign = "right";
+        ctx.fillStyle = "#0b0b0c"; ctx.font = "bold 11px sans-serif"; ctx.textAlign = "right";
 
         const lbl = it.title.length > 16 ? it.title.slice(0, 15) + "…" : it.title;
 
@@ -8540,9 +8652,7 @@
 
       });
 
-      // Pointer at top
-
-      ctx.fillStyle = "#fbfaf7";
+      ctx.fillStyle = "#eef0f4";
 
       ctx.beginPath(); ctx.moveTo(w / 2 - 9, 4); ctx.lineTo(w / 2 + 9, 4); ctx.lineTo(w / 2, 22); ctx.closePath(); ctx.fill();
 
@@ -9284,7 +9394,7 @@
 
 
 
-    /* Zero-Dependency Stored .ZIP Generator for 1-Click GitHub Repo Export */
+    /* Standards-Compliant Zero-Dependency .ZIP Builder (UTF-8 + DOS Timestamps) */
 
     function buildZipBlob(files) {
 
@@ -9302,6 +9412,16 @@
 
       const crc32 = (u8) => { let c = 0xffffffff; for (let i = 0; i < u8.length; i++) c = crcTable[(c ^ u8[i]) & 0xff] ^ (c >>> 8); return (c ^ 0xffffffff) >>> 0; };
 
+
+
+      const now = new Date();
+
+      const dosTime = ((now.getHours() & 31) << 11) | ((now.getMinutes() & 63) << 5) | ((now.getSeconds() >> 1) & 31);
+
+      const dosDate = (((Math.max(1980, now.getFullYear()) - 1980) & 127) << 9) | (((now.getMonth() + 1) & 15) << 5) | (now.getDate() & 31);
+
+
+
       const enc = new TextEncoder(), locals = [], centrals = [];
 
       let offset = 0;
@@ -9314,11 +9434,31 @@
 
         const crc = crc32(dataB);
 
+
+
         const lh = new ArrayBuffer(30 + nameB.length), lv = new DataView(lh);
 
-        lv.setUint32(0, 0x04034b50, true); lv.setUint16(4, 20, true); lv.setUint32(14, crc, true);
+        lv.setUint32(0, 0x04034b50, true);
 
-        lv.setUint32(18, dataB.length, true); lv.setUint32(22, dataB.length, true); lv.setUint16(26, nameB.length, true);
+        lv.setUint16(4, 20, true);
+
+        lv.setUint16(6, 0x0800, true);
+
+        lv.setUint16(8, 0, true);
+
+        lv.setUint16(10, dosTime, true);
+
+        lv.setUint16(12, dosDate, true);
+
+        lv.setUint32(14, crc, true);
+
+        lv.setUint32(18, dataB.length, true);
+
+        lv.setUint32(22, dataB.length, true);
+
+        lv.setUint16(26, nameB.length, true);
+
+        lv.setUint16(28, 0, true);
 
         new Uint8Array(lh, 30).set(nameB);
 
@@ -9328,11 +9468,29 @@
 
         const ch = new ArrayBuffer(46 + nameB.length), cv = new DataView(ch);
 
-        cv.setUint32(0, 0x02014b50, true); cv.setUint16(4, 20, true); cv.setUint16(6, 20, true);
+        cv.setUint32(0, 0x02014b50, true);
 
-        cv.setUint32(16, crc, true); cv.setUint32(20, dataB.length, true); cv.setUint32(24, dataB.length, true);
+        cv.setUint16(4, 20, true);
 
-        cv.setUint16(28, nameB.length, true); cv.setUint32(42, offset, true);
+        cv.setUint16(6, 20, true);
+
+        cv.setUint16(8, 0x0800, true);
+
+        cv.setUint16(10, 0, true);
+
+        cv.setUint16(12, dosTime, true);
+
+        cv.setUint16(14, dosDate, true);
+
+        cv.setUint32(16, crc, true);
+
+        cv.setUint32(20, dataB.length, true);
+
+        cv.setUint32(24, dataB.length, true);
+
+        cv.setUint16(28, nameB.length, true);
+
+        cv.setUint32(42, offset, true);
 
         new Uint8Array(ch, 46).set(nameB);
 
@@ -9346,11 +9504,55 @@
 
       const eocd = new ArrayBuffer(22), ev = new DataView(eocd);
 
-      ev.setUint32(0, 0x06054b50, true); ev.setUint16(8, files.length, true); ev.setUint16(10, files.length, true);
+      ev.setUint32(0, 0x06054b50, true);
 
-      ev.setUint32(12, cSize, true); ev.setUint32(16, offset, true);
+      ev.setUint16(8, files.length, true);
+
+      ev.setUint16(10, files.length, true);
+
+      ev.setUint32(12, cSize, true);
+
+      ev.setUint32(16, offset, true);
 
       return new Blob([...locals, ...centrals, new Uint8Array(eocd)], { type: "application/zip" });
+
+    }
+
+
+
+    function buildCleanIndexHTML() {
+
+      const clone = document.documentElement.cloneNode(true);
+
+      clone.querySelectorAll(".modal-backdrop, .passport-drawer, .drawer-backdrop").forEach(el => el.classList.add("hidden"));
+
+      clone.querySelectorAll(".toast, #zip-fallback-box").forEach(el => el.remove());
+
+      const bodyEl = clone.querySelector("body");
+
+      if (bodyEl) bodyEl.classList.remove("is-visitor");
+
+      const tInp = clone.querySelector("#gh-token");
+
+      if (tInp) { tInp.removeAttribute("value"); tInp.value = ""; }
+
+      const zSt = clone.querySelector("#zip-status");
+
+      if (zSt) zSt.textContent = "";
+
+      return "<!DOCTYPE html>\n" + clone.outerHTML;
+
+    }
+
+
+
+    function downloadCleanIndexHTML() {
+
+      const blob = new Blob([buildCleanIndexHTML()], { type: "text/html;charset=utf-8" });
+
+      triggerBlobDownload(blob, "index.html");
+
+      showToast("📄 Downloaded clean index.html");
 
     }
 
@@ -9362,65 +9564,101 @@
 
       const st = document.getElementById("zip-status");
 
-      st.textContent = "Packaging clean index.html, data & photos...";
+      const pane = document.getElementById("adv-pane-zip");
 
-      const clone = document.documentElement.cloneNode(true);
+      if (st) st.textContent = "⏳ Packaging clean index.html, data & photos...";
 
-      clone.querySelectorAll(".modal-backdrop, .passport-drawer, .drawer-backdrop").forEach(el => el.classList.add("hidden"));
+      try {
 
-      const tInp = clone.querySelector("#gh-token"); if (tInp) tInp.setAttribute("value", "");
+        const htmlStr = buildCleanIndexHTML();
 
-      const htmlStr = "<!DOCTYPE html>\n" + clone.outerHTML;
+        const jsonStr = JSON.stringify(buildExportPayload(), null, 2);
 
+        const files = [
 
+          { name: "index.html", data: htmlStr },
 
-      const files = [
+          { name: "data/nocturne-data.json", data: jsonStr },
 
-        { name: "index.html", data: htmlStr },
+          { name: "README.md", data: "# Nocturne Board\n\nUpload these files to a GitHub repository and enable **Settings → Pages → main / root** to launch.\n" }
 
-        { name: "data/nocturne-data.json", data: JSON.stringify(buildExportPayload(), null, 2) },
-
-        { name: "README.md", data: "# Nocturne Board\n\nUpload these files to a GitHub repository and enable **Settings → Pages → main / root** to launch.\n" }
-
-      ];
+        ];
 
 
 
-      for (const it of state.items) {
+        for (const it of state.items) {
 
-        if (it.photoKey && it.photoFile) {
+          if (it.photoKey && it.photoFile) {
 
-          const dataUrl = await PhotoVault.get(it.photoKey);
+            try {
 
-          if (dataUrl && dataUrl.includes(",")) {
+              const dataUrl = await PhotoVault.get(it.photoKey);
 
-            const bin = atob(dataUrl.split(",")[1]);
+              if (dataUrl && dataUrl.includes(",")) {
 
-            const u8 = new Uint8Array(bin.length);
+                const bin = atob(dataUrl.split(",")[1]);
 
-            for (let i = 0; i < bin.length; i++) u8[i] = bin.charCodeAt(i);
+                const u8 = new Uint8Array(bin.length);
 
-            files.push({ name: `assets/photos/${it.photoFile}`, data: u8 });
+                for (let i = 0; i < bin.length; i++) u8[i] = bin.charCodeAt(i);
+
+                files.push({ name: `assets/photos/${it.photoFile}`, data: u8 });
+
+              }
+
+            } catch (_) {}
 
           }
 
         }
 
+
+
+        const blob = buildZipBlob(files);
+
+        const zipUrl = triggerBlobDownload(blob, "nocturne-board-github-repo.zip");
+
+        const sizeKB = Math.max(1, Math.round(blob.size / 1024));
+
+        if (st) st.textContent = `✅ Ready (${files.length} files, ${sizeKB} KB)!`;
+
+
+
+        if (pane) {
+
+          let fb = document.getElementById("zip-fallback-box");
+
+          if (!fb) {
+
+            fb = document.createElement("div");
+
+            fb.id = "zip-fallback-box";
+
+            fb.style.cssText = "display:flex;flex-wrap:wrap;gap:6px;padding-top:4px;";
+
+            pane.appendChild(fb);
+
+          }
+
+          fb.innerHTML = `
+
+            <a class="btn btn--cyan btn--sm" href="${zipUrl}" download="nocturne-board-github-repo.zip">⬇️ Direct .zip Link</a>
+
+            <button class="btn btn--sm" type="button" onclick="downloadCleanIndexHTML()">📄 index.html Only</button>
+
+            <button class="btn btn--sm" type="button" onclick="exportLocalJSON()">📥 nocturne-data.json</button>`;
+
+        }
+
+        showToast("📦 Downloaded GitHub Repo .zip!");
+
+      } catch (err) {
+
+        if (st) st.textContent = "⚠️ Zip export failed: " + (err?.message || err);
+
+        showToast("Zip export error: " + (err?.message || err));
+
       }
-
-      const blob = buildZipBlob(files);
-
-      const a = document.createElement("a");
-
-      a.href = URL.createObjectURL(blob);
-
-      a.download = "nocturne-board-github-repo.zip";
-
-      a.click();
-
-      st.textContent = `✅ Downloaded (${files.length} files)! Unzip and upload to GitHub.`;
-
-      showToast("📦 Downloaded GitHub Repo .zip!");
 
     }
 
@@ -9470,15 +9708,9 @@
 
     function exportLocalJSON() {
 
-      const blob = new Blob([JSON.stringify(buildExportPayload(), null, 2)], { type: "application/json" });
+      const blob = new Blob([JSON.stringify(buildExportPayload(), null, 2)], { type: "application/json;charset=utf-8" });
 
-      const a = document.createElement("a");
-
-      a.href = URL.createObjectURL(blob);
-
-      a.download = "nocturne-data.json";
-
-      a.click();
+      triggerBlobDownload(blob, "nocturne-data.json");
 
       showToast("📥 Exported nocturne-data.json");
 
@@ -9631,5 +9863,3 @@
 </body>
 
 </html>
-
-</head>
