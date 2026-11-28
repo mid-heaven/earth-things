@@ -1,6 +1,6 @@
 {
   "version": 5,
-  "exportedAt": "2026-11-28T01:01:51.416Z",
+  "exportedAt": "2026-11-28T01:01:54.485Z",
   "categories": [
     {
       "id": "CAFES",
@@ -435,40 +435,6 @@
       "favorite": false,
       "visited": false,
       "visits": 0,
-      "verdict": "",
-      "notes": ""
-    },
-    {
-      "id": "a2",
-      "categoryId": "ACTIVITIES",
-      "title": "Midnight Solitary Arcade Run",
-      "desc": "Play rhythm games or pinball solo after sunset.",
-      "tags": [
-        "Medium",
-        "Nighttime",
-        "Indoor Outing"
-      ],
-      "rating": 0,
-      "favorite": false,
-      "visited": false,
-      "visits": 0,
-      "verdict": "",
-      "notes": ""
-    },
-    {
-      "id": "s1",
-      "categoryId": "FOOD_SPOTS",
-      "title": "Mendokoro Ramenba",
-      "desc": "Counter-only rich tonkotsu ramen experience.",
-      "tags": [
-        "₱₱",
-        "Solo-Friendly",
-        "Makati"
-      ],
-      "rating": 0,
-      "favorite": true,
-      "visited": true,
-      "visits": 5,
       "verdict": "",
       "notes": ""
     },
