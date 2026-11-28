@@ -1,6 +1,6 @@
 {
   "version": 6,
-  "exportedAt": "2026-11-28T06:47:17.568Z",
+  "exportedAt": "2026-11-28T06:47:36.602Z",
   "categories": [
     {
       "id": "CAFES",
@@ -400,8 +400,8 @@
       "link": "https://open.spotify.com/album/4TQqRcEliluExEwsmWVenF?si=tT5Im3_ATtWhR_HrwM49NQ",
       "expectation": 4,
       "reality": 9,
-      "notes": "",
-      "reviewedAt": 1795848437562,
+      "notes": "I love this.",
+      "reviewedAt": 1795848456597,
       "photoKey": "photo_u_1795833063334",
       "photoFile": "photo_u_1795833063334.jpg",
       "photoDirty": false,
