@@ -1,6 +1,6 @@
 {
   "version": 5,
-  "exportedAt": "2026-11-28T01:01:31.314Z",
+  "exportedAt": "2026-11-28T01:01:33.808Z",
   "categories": [
     {
       "id": "CAFES",
@@ -435,23 +435,6 @@
       "favorite": false,
       "visited": false,
       "visits": 0,
-      "verdict": "",
-      "notes": ""
-    },
-    {
-      "id": "m1",
-      "categoryId": "MUSIC",
-      "title": "C418 — Volume Alpha",
-      "desc": "Nostalgic ambient piano soundscapes for deep focus sprints.",
-      "tags": [
-        "Deep Focus",
-        "Melancholy",
-        "Album"
-      ],
-      "rating": 0,
-      "favorite": true,
-      "visited": true,
-      "visits": 10,
       "verdict": "",
       "notes": ""
     },
