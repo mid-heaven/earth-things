@@ -1,6 +1,6 @@
 {
   "version": 5,
-  "exportedAt": "2026-11-28T01:01:28.658Z",
+  "exportedAt": "2026-11-28T01:01:31.314Z",
   "categories": [
     {
       "id": "CAFES",
@@ -625,23 +625,6 @@
       "favorite": true,
       "visited": true,
       "visits": 2,
-      "verdict": "",
-      "notes": ""
-    },
-    {
-      "id": "g1",
-      "categoryId": "GAMES",
-      "title": "Balatro",
-      "desc": "Poker-inspired roguelike deckbuilder with hypnotic pacing.",
-      "tags": [
-        "Solo",
-        "Under 30m",
-        "High Strategy"
-      ],
-      "rating": 0,
-      "favorite": true,
-      "visited": true,
-      "visits": 15,
       "verdict": "",
       "notes": ""
     },
