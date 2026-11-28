@@ -1,6 +1,6 @@
 {
   "version": 5,
-  "exportedAt": "2026-11-28T01:01:44.095Z",
+  "exportedAt": "2026-11-28T01:01:46.428Z",
   "categories": [
     {
       "id": "CAFES",
@@ -539,22 +539,6 @@
       "favorite": true,
       "visited": true,
       "visits": 9,
-      "verdict": "",
-      "notes": ""
-    },
-    {
-      "id": "p1",
-      "categoryId": "CREATIVE_PROMPTS",
-      "title": "Ink & Wash Warmup",
-      "desc": "Sketch 3 everyday desk objects with black ink & water wash.",
-      "tags": [
-        "Ink/Sketch",
-        "10-Min Warmup"
-      ],
-      "rating": 0,
-      "favorite": false,
-      "visited": false,
-      "visits": 0,
       "verdict": "",
       "notes": ""
     },
