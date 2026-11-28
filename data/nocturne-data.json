@@ -1,6 +1,6 @@
 {
   "version": 5,
-  "exportedAt": "2026-11-28T01:01:59.680Z",
+  "exportedAt": "2026-11-28T01:02:03.441Z",
   "categories": [
     {
       "id": "CAFES",
@@ -384,43 +384,7 @@
       ]
     }
   ],
-  "items": [
-    {
-      "id": "c3",
-      "categoryId": "CAFES",
-      "title": "Yardstick Coffee",
-      "desc": "Bright minimalist design, strong cold brews, reliable WiFi.",
-      "tags": [
-        "Quiet/Study",
-        "Makati",
-        "Strong AC"
-      ],
-      "rating": 0,
-      "favorite": false,
-      "visited": true,
-      "visits": 3,
-      "verdict": "",
-      "notes": "",
-      "lastVisitedAt": 1795827189244
-    },
-    {
-      "id": "c4",
-      "categoryId": "CAFES",
-      "title": "Single Origin",
-      "desc": "Spacious seating, great non-coffee teas & warm ambient jazz.",
-      "tags": [
-        "Non-Coffee Friendly",
-        "San Juan",
-        "Late Night"
-      ],
-      "rating": 0,
-      "favorite": false,
-      "visited": false,
-      "visits": 0,
-      "verdict": "",
-      "notes": ""
-    }
-  ],
+  "items": [],
   "savedPresets": [],
   "lockHistory": [
     {
