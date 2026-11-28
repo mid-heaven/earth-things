@@ -1,6 +1,6 @@
 {
   "version": 5,
-  "exportedAt": "2026-11-28T01:01:22.883Z",
+  "exportedAt": "2026-11-28T01:01:25.552Z",
   "categories": [
     {
       "id": "CAFES",
@@ -658,40 +658,6 @@
       "favorite": false,
       "visited": false,
       "visits": 0,
-      "verdict": "",
-      "notes": ""
-    },
-    {
-      "id": "k1",
-      "categoryId": "SKILL_SPRINTS",
-      "title": "15-Min Penmanship Drill",
-      "desc": "Practice steady copperplate loops on grid paper.",
-      "tags": [
-        "Penmanship",
-        "Analog Only",
-        "Low Brainpower"
-      ],
-      "rating": 0,
-      "favorite": false,
-      "visited": true,
-      "visits": 3,
-      "verdict": "",
-      "notes": ""
-    },
-    {
-      "id": "ex1",
-      "categoryId": "WORKOUTS",
-      "title": "20-Min Dumbbell Complex",
-      "desc": "Clean, front squat, press & bent row back-to-back.",
-      "tags": [
-        "Dumbbells Only",
-        "20 Min",
-        "Indoor"
-      ],
-      "rating": 0,
-      "favorite": true,
-      "visited": true,
-      "visits": 7,
       "verdict": "",
       "notes": ""
     },
