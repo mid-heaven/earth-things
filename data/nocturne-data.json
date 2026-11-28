@@ -1,6 +1,6 @@
 {
   "version": 5,
-  "exportedAt": "2026-11-28T01:01:39.145Z",
+  "exportedAt": "2026-11-28T01:01:41.596Z",
   "categories": [
     {
       "id": "CAFES",
@@ -606,22 +606,6 @@
       "favorite": true,
       "visited": true,
       "visits": 5,
-      "verdict": "",
-      "notes": ""
-    },
-    {
-      "id": "lo1",
-      "categoryId": "LOADOUTS",
-      "title": "Heavy AC Study Armor",
-      "desc": "Oversized hoodie, warm socks, ANC headphones, canvas tote.",
-      "tags": [
-        "Heavy AC/Layers",
-        "Full Study Kit"
-      ],
-      "rating": 0,
-      "favorite": true,
-      "visited": true,
-      "visits": 10,
       "verdict": "",
       "notes": ""
     }
