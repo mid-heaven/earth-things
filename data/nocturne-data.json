@@ -1,6 +1,6 @@
 {
   "version": 5,
-  "exportedAt": "2026-11-28T01:01:20.450Z",
+  "exportedAt": "2026-11-28T01:01:22.883Z",
   "categories": [
     {
       "id": "CAFES",
@@ -503,23 +503,6 @@
       "favorite": true,
       "visited": true,
       "visits": 2,
-      "verdict": "",
-      "notes": ""
-    },
-    {
-      "id": "a1",
-      "categoryId": "ACTIVITIES",
-      "title": "15-Min Ambient Journaling",
-      "desc": "Fountain pen on dot-grid notebook under warm desk light.",
-      "tags": [
-        "Low Energy",
-        "15-30m",
-        "At Home"
-      ],
-      "rating": 0,
-      "favorite": true,
-      "visited": true,
-      "visits": 8,
       "verdict": "",
       "notes": ""
     },
