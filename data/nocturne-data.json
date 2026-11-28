@@ -1,6 +1,6 @@
 {
   "version": 5,
-  "exportedAt": "2026-11-28T01:01:36.693Z",
+  "exportedAt": "2026-11-28T01:01:39.145Z",
   "categories": [
     {
       "id": "CAFES",
@@ -473,23 +473,6 @@
       "notes": ""
     },
     {
-      "id": "b1",
-      "categoryId": "BOOKS",
-      "title": "Exhalation — Ted Chiang",
-      "desc": "Philosophical sci-fi short stories about time and memory.",
-      "tags": [
-        "Fiction",
-        "Immersive",
-        "Easy Read"
-      ],
-      "rating": 0,
-      "favorite": true,
-      "visited": true,
-      "visits": 2,
-      "verdict": "",
-      "notes": ""
-    },
-    {
       "id": "a2",
       "categoryId": "ACTIVITIES",
       "title": "Midnight Solitary Arcade Run",
@@ -503,23 +486,6 @@
       "favorite": false,
       "visited": false,
       "visits": 0,
-      "verdict": "",
-      "notes": ""
-    },
-    {
-      "id": "f1",
-      "categoryId": "MEALS",
-      "title": "Garlic Butter Egg Rice Bowl",
-      "desc": "10-minute skillet bowl with crispy fried eggs & furikake.",
-      "tags": [
-        "Stovetop-Only",
-        "Under 15m",
-        "High-Protein"
-      ],
-      "rating": 0,
-      "favorite": true,
-      "visited": true,
-      "visits": 6,
       "verdict": "",
       "notes": ""
     },
