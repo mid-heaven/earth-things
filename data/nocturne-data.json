@@ -1,0 +1,816 @@
+{
+  "version": 5,
+  "exportedAt": "2026-11-28T00:42:41.158Z",
+  "categories": [
+    {
+      "id": "CAFES",
+      "name": "Cafes & Study",
+      "icon": "☕",
+      "chips": [
+        "Quiet/Study",
+        "Non-Coffee Friendly",
+        "Strong AC",
+        "Late Night",
+        "Moody Lighting",
+        "Makati",
+        "QC",
+        "San Juan",
+        "Mandaluyong",
+        "Manila",
+        "Cavite"
+      ],
+      "rubric": [
+        "AC & Comfort",
+        "Noise Floor",
+        "Non-Coffee Menu"
+      ]
+    },
+    {
+      "id": "MUSIC",
+      "name": "Music & Albums",
+      "icon": "🎧",
+      "chips": [
+        "Deep Focus",
+        "Late Night",
+        "High Energy",
+        "Melancholy",
+        "Indie/Alt",
+        "Album",
+        "Playlist",
+        "Soundtrack"
+      ],
+      "rubric": [
+        "Focus/Flow",
+        "Energy Cost",
+        "Mood Lift"
+      ]
+    },
+    {
+      "id": "MOVIES",
+      "name": "Movies",
+      "icon": "🎬",
+      "chips": [
+        "Atmospheric/Visual",
+        "Sharp Comedy",
+        "Sci-Fi/Mind-Bender",
+        "Neo-Noir/Drama",
+        "Quick <100m",
+        "Standard",
+        "Epic"
+      ],
+      "rubric": [
+        "Atmosphere",
+        "Pacing",
+        "Revisit Value"
+      ]
+    },
+    {
+      "id": "BOOKS",
+      "name": "Books & Reads",
+      "icon": "📚",
+      "chips": [
+        "Fiction",
+        "Essays/Diaries",
+        "Poetry",
+        "Manhwa/Light Novel",
+        "Easy Read",
+        "Immersive",
+        "Dense/Study"
+      ],
+      "rubric": [
+        "Atmosphere",
+        "Pacing",
+        "Revisit Value"
+      ]
+    },
+    {
+      "id": "ACTIVITIES",
+      "name": "Activities",
+      "icon": "🎯",
+      "chips": [
+        "Low Energy",
+        "Medium",
+        "High",
+        "15-30m",
+        "1-2h",
+        "At Home",
+        "Indoor Outing",
+        "Nighttime"
+      ],
+      "rubric": [
+        "Focus/Flow",
+        "Energy Cost",
+        "Mood Lift"
+      ]
+    },
+    {
+      "id": "MEALS",
+      "name": "Meals & Cooking",
+      "icon": "🍳",
+      "chips": [
+        "Stovetop-Only",
+        "High-Protein",
+        "Under 15m",
+        "Zero-Cook",
+        "Takeout",
+        "Sweet/Treat"
+      ],
+      "rubric": [
+        "Prep Effort",
+        "Satiety",
+        "Remake Odds"
+      ]
+    },
+    {
+      "id": "FOOD_SPOTS",
+      "name": "Food Spots & Solo",
+      "icon": "🍜",
+      "chips": [
+        "₱",
+        "₱₱",
+        "₱₱₱",
+        "Solo-Friendly",
+        "Late Night",
+        "No-Queue",
+        "Makati",
+        "QC",
+        "San Juan",
+        "Mandaluyong",
+        "Manila",
+        "Cavite"
+      ],
+      "rubric": [
+        "Flavor",
+        "Value",
+        "AC/Comfort"
+      ]
+    },
+    {
+      "id": "CULTURE_THRIFT",
+      "name": "Culture & Thrift",
+      "icon": "🖼️",
+      "chips": [
+        "Museum/Gallery",
+        "Thrift/Ukay",
+        "Indie Screening",
+        "Bookstore",
+        "Free Entry",
+        "Air-Conditioned",
+        "Makati",
+        "QC",
+        "San Juan",
+        "Mandaluyong",
+        "Manila",
+        "Cavite"
+      ],
+      "rubric": [
+        "Finds/Payoff",
+        "Crowd Level",
+        "Vibe"
+      ]
+    },
+    {
+      "id": "NIGHT_WALKS",
+      "name": "Night Walks",
+      "icon": "🌙",
+      "chips": [
+        "After Sunset",
+        "Transit-Easy",
+        "Under ₱500",
+        "Solo",
+        "Quiet"
+      ],
+      "rubric": [
+        "Atmosphere",
+        "Safety/Ease",
+        "Reset Factor"
+      ]
+    },
+    {
+      "id": "SHOWS_MANHWA",
+      "name": "Shows & Manhwa",
+      "icon": "📺",
+      "chips": [
+        "Completed",
+        "Ongoing",
+        "Short Episodes",
+        "Mind-Game/Thriller",
+        "Comedy",
+        "Dark Fantasy"
+      ],
+      "rubric": [
+        "Hook",
+        "Art/Direction",
+        "Binge Risk"
+      ]
+    },
+    {
+      "id": "GAMES",
+      "name": "Games",
+      "icon": "👾",
+      "chips": [
+        "Solo",
+        "Local Co-Op",
+        "Tabletop/Card",
+        "Under 30m",
+        "High Strategy",
+        "Turn-Brain-Off"
+      ],
+      "rubric": [
+        "Replayability",
+        "Setup Friction",
+        "Tension"
+      ]
+    },
+    {
+      "id": "CREATIVE_PROMPTS",
+      "name": "Creative Prompts",
+      "icon": "🎨",
+      "chips": [
+        "Writing/Poetry",
+        "Journal Prompt",
+        "Ink/Sketch",
+        "Watercolor",
+        "Code Toy",
+        "10-Min Warmup"
+      ],
+      "rubric": [
+        "Friction",
+        "Surprise Factor",
+        "Keep-Worthy"
+      ]
+    },
+    {
+      "id": "SKILL_SPRINTS",
+      "name": "Skill Sprints",
+      "icon": "⚡",
+      "chips": [
+        "Language Drill",
+        "Penmanship",
+        "Technique Practice",
+        "Low Brainpower",
+        "Analog Only"
+      ],
+      "rubric": [
+        "Focus Lock",
+        "Progress Felt",
+        "Repeatability"
+      ]
+    },
+    {
+      "id": "WORKOUTS",
+      "name": "Workouts & Move",
+      "icon": "🏋️",
+      "chips": [
+        "Dumbbells Only",
+        "Track/Run",
+        "Indoor",
+        "20 Min",
+        "45+ Min",
+        "Recovery"
+      ],
+      "rubric": [
+        "Effort",
+        "Joint Feel",
+        "Sustain"
+      ]
+    },
+    {
+      "id": "NIGHT_RESETS",
+      "name": "Night Resets",
+      "icon": "🧘",
+      "chips": [
+        "Zero-Screen",
+        "5-Min Reset",
+        "Pre-Sleep",
+        "Audio Only",
+        "Breathwork"
+      ],
+      "rubric": [
+        "Calmness",
+        "Friction",
+        "Sleep Aid"
+      ]
+    },
+    {
+      "id": "RABBIT_HOLES",
+      "name": "Rabbit Holes",
+      "icon": "🕳️",
+      "chips": [
+        "Under 15m",
+        "30-60m",
+        "Video Essay",
+        "Podcast",
+        "Written Essay",
+        "Design/Craft",
+        "Obscure Lore"
+      ],
+      "rubric": [
+        "Insight",
+        "Density",
+        "Bookmark Value"
+      ]
+    },
+    {
+      "id": "LIFE_ADMIN",
+      "name": "Life-Admin",
+      "icon": "🧹",
+      "chips": [
+        "5-Min Quick",
+        "15-Min Sprint",
+        "Digital Cleanup",
+        "Room/Desk",
+        "Errand",
+        "Zero-Brainpower"
+      ],
+      "rubric": [
+        "Friction",
+        "Relief Factor",
+        "Visual Payoff"
+      ]
+    },
+    {
+      "id": "SOCIAL_PINGS",
+      "name": "Social Pings",
+      "icon": "💌",
+      "chips": [
+        "Quick Text",
+        "Send a Link/Rec",
+        "Food/Cafe Invite",
+        "Game Night",
+        "Family",
+        "Overdue"
+      ],
+      "rubric": [
+        "Social Battery",
+        "Warmth",
+        "Momentum"
+      ]
+    },
+    {
+      "id": "MICRO_REWARDS",
+      "name": "Micro-Rewards",
+      "icon": "🎁",
+      "chips": [
+        "Free",
+        "Under ₱300",
+        "Under ₱1000",
+        "Sweet/Drink",
+        "Stationery/Analog",
+        "Guilt-Free"
+      ],
+      "rubric": [
+        "Joy per Peso",
+        "Longevity",
+        "Hype"
+      ]
+    },
+    {
+      "id": "LOADOUTS",
+      "name": "Outfit & Loadouts",
+      "icon": "🎒",
+      "chips": [
+        "Monochrome",
+        "Heavy AC/Layers",
+        "Rainy Day",
+        "Light Carry",
+        "Full Study Kit",
+        "Errand Mode"
+      ],
+      "rubric": [
+        "Comfort",
+        "Silhouette",
+        "Practicality"
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "c1",
+      "categoryId": "CAFES",
+      "title": "Habitual Coffee",
+      "desc": "Minimalist concrete sanctuary with stellar pour-overs & quiet corners.",
+      "tags": [
+        "Quiet/Study",
+        "Makati",
+        "Strong AC"
+      ],
+      "rating": 5,
+      "favorite": true,
+      "pinned": true,
+      "visited": true,
+      "visits": 4,
+      "verdict": "CORE ROTATION",
+      "notes": "Best before 11 AM. Corner bench has outlets."
+    },
+    {
+      "id": "c2",
+      "categoryId": "CAFES",
+      "title": "Resonate Coffee",
+      "desc": "Moody dim lighting, house Hojicha & Strawberry Matcha, late-night study tables.",
+      "tags": [
+        "Moody Lighting",
+        "Non-Coffee Friendly",
+        "Late Night",
+        "QC"
+      ],
+      "rating": 5,
+      "favorite": true,
+      "visited": false,
+      "visits": 0
+    },
+    {
+      "id": "c3",
+      "categoryId": "CAFES",
+      "title": "Yardstick Coffee",
+      "desc": "Bright minimalist design, strong cold brews, reliable WiFi.",
+      "tags": [
+        "Quiet/Study",
+        "Makati",
+        "Strong AC"
+      ],
+      "rating": 4,
+      "favorite": false,
+      "visited": true,
+      "visits": 2
+    },
+    {
+      "id": "c4",
+      "categoryId": "CAFES",
+      "title": "Single Origin",
+      "desc": "Spacious seating, great non-coffee teas & warm ambient jazz.",
+      "tags": [
+        "Non-Coffee Friendly",
+        "San Juan",
+        "Late Night"
+      ],
+      "rating": 4,
+      "favorite": false,
+      "visited": false,
+      "visits": 0
+    },
+    {
+      "id": "m1",
+      "categoryId": "MUSIC",
+      "title": "C418 — Volume Alpha",
+      "desc": "Nostalgic ambient piano soundscapes for deep focus sprints.",
+      "tags": [
+        "Deep Focus",
+        "Melancholy",
+        "Album"
+      ],
+      "rating": 5,
+      "favorite": true,
+      "visited": true,
+      "visits": 10
+    },
+    {
+      "id": "m2",
+      "categoryId": "MUSIC",
+      "title": "Japanese City Pop 80s",
+      "desc": "Upbeat retro synth grooves for evening focus & design.",
+      "tags": [
+        "High Energy",
+        "Indie/Alt",
+        "Playlist"
+      ],
+      "rating": 4,
+      "favorite": false,
+      "visited": true,
+      "visits": 5
+    },
+    {
+      "id": "m3",
+      "categoryId": "MUSIC",
+      "title": "Lo-Fi Beats to Relax to",
+      "desc": "Smooth chillhop loops with soft tape hiss.",
+      "tags": [
+        "Late Night",
+        "Deep Focus",
+        "Playlist"
+      ],
+      "rating": 4,
+      "favorite": false,
+      "visited": false,
+      "visits": 0
+    },
+    {
+      "id": "v1",
+      "categoryId": "MOVIES",
+      "title": "Blade Runner 2049",
+      "desc": "Neon noir synth spectacle with unmatched atmospheric density.",
+      "tags": [
+        "Atmospheric/Visual",
+        "Sci-Fi/Mind-Bender",
+        "Epic"
+      ],
+      "rating": 5,
+      "favorite": true,
+      "visited": true,
+      "visits": 3
+    },
+    {
+      "id": "v2",
+      "categoryId": "MOVIES",
+      "title": "Perfect Days (2023)",
+      "desc": "Quiet slice-of-life meditation on routine, trees, and cassette tapes.",
+      "tags": [
+        "Atmospheric/Visual",
+        "Quick <100m",
+        "Neo-Noir/Drama"
+      ],
+      "rating": 5,
+      "favorite": true,
+      "visited": false,
+      "visits": 0
+    },
+    {
+      "id": "b1",
+      "categoryId": "BOOKS",
+      "title": "Exhalation — Ted Chiang",
+      "desc": "Philosophical sci-fi short stories about time and memory.",
+      "tags": [
+        "Fiction",
+        "Immersive",
+        "Easy Read"
+      ],
+      "rating": 5,
+      "favorite": true,
+      "visited": true,
+      "visits": 2
+    },
+    {
+      "id": "a1",
+      "categoryId": "ACTIVITIES",
+      "title": "15-Min Ambient Journaling",
+      "desc": "Fountain pen on dot-grid notebook under warm desk light.",
+      "tags": [
+        "Low Energy",
+        "15-30m",
+        "At Home"
+      ],
+      "rating": 5,
+      "favorite": true,
+      "visited": true,
+      "visits": 8
+    },
+    {
+      "id": "a2",
+      "categoryId": "ACTIVITIES",
+      "title": "Midnight Solitary Arcade Run",
+      "desc": "Play rhythm games or pinball solo after sunset.",
+      "tags": [
+        "Medium",
+        "Nighttime",
+        "Indoor Outing"
+      ],
+      "rating": 4,
+      "favorite": false,
+      "visited": false,
+      "visits": 0
+    },
+    {
+      "id": "f1",
+      "categoryId": "MEALS",
+      "title": "Garlic Butter Egg Rice Bowl",
+      "desc": "10-minute skillet bowl with crispy fried eggs & furikake.",
+      "tags": [
+        "Stovetop-Only",
+        "Under 15m",
+        "High-Protein"
+      ],
+      "rating": 5,
+      "favorite": true,
+      "visited": true,
+      "visits": 6
+    },
+    {
+      "id": "s1",
+      "categoryId": "FOOD_SPOTS",
+      "title": "Mendokoro Ramenba",
+      "desc": "Counter-only rich tonkotsu ramen experience.",
+      "tags": [
+        "₱₱",
+        "Solo-Friendly",
+        "Makati"
+      ],
+      "rating": 5,
+      "favorite": true,
+      "visited": true,
+      "visits": 5
+    },
+    {
+      "id": "s2",
+      "categoryId": "FOOD_SPOTS",
+      "title": "Marugame Udon",
+      "desc": "Fast-casual self-serve hot udon and crispy tempura.",
+      "tags": [
+        "₱",
+        "Solo-Friendly",
+        "No-Queue",
+        "QC"
+      ],
+      "rating": 4,
+      "favorite": false,
+      "visited": true,
+      "visits": 4
+    },
+    {
+      "id": "t1",
+      "categoryId": "CULTURE_THRIFT",
+      "title": "Hub: Make Lab / Escolta",
+      "desc": "Artisan indie pop-ups, vintage vinyl, and heritage coffee.",
+      "tags": [
+        "Thrift/Ukay",
+        "Bookstore",
+        "Manila",
+        "Air-Conditioned"
+      ],
+      "rating": 5,
+      "favorite": true,
+      "visited": true,
+      "visits": 3
+    },
+    {
+      "id": "w1",
+      "categoryId": "NIGHT_WALKS",
+      "title": "Salcedo Park Evening Loop",
+      "desc": "Shaded tree-lined perimeter walk after 8 PM.",
+      "tags": [
+        "After Sunset",
+        "Solo",
+        "Quiet",
+        "Under ₱500"
+      ],
+      "rating": 5,
+      "favorite": true,
+      "visited": true,
+      "visits": 9
+    },
+    {
+      "id": "sh1",
+      "categoryId": "SHOWS_MANHWA",
+      "title": "Cyberpunk: Edgerunners",
+      "desc": "Visceral 10-episode anime sprint through Night City.",
+      "tags": [
+        "Completed",
+        "Short Episodes",
+        "Dark Fantasy"
+      ],
+      "rating": 5,
+      "favorite": true,
+      "visited": true,
+      "visits": 2
+    },
+    {
+      "id": "g1",
+      "categoryId": "GAMES",
+      "title": "Balatro",
+      "desc": "Poker-inspired roguelike deckbuilder with hypnotic pacing.",
+      "tags": [
+        "Solo",
+        "Under 30m",
+        "High Strategy"
+      ],
+      "rating": 5,
+      "favorite": true,
+      "visited": true,
+      "visits": 15
+    },
+    {
+      "id": "p1",
+      "categoryId": "CREATIVE_PROMPTS",
+      "title": "Ink & Wash Warmup",
+      "desc": "Sketch 3 everyday desk objects with black ink & water wash.",
+      "tags": [
+        "Ink/Sketch",
+        "10-Min Warmup"
+      ],
+      "rating": 4,
+      "favorite": false,
+      "visited": false,
+      "visits": 0
+    },
+    {
+      "id": "k1",
+      "categoryId": "SKILL_SPRINTS",
+      "title": "15-Min Penmanship Drill",
+      "desc": "Practice steady copperplate loops on grid paper.",
+      "tags": [
+        "Penmanship",
+        "Analog Only",
+        "Low Brainpower"
+      ],
+      "rating": 4,
+      "favorite": false,
+      "visited": true,
+      "visits": 3
+    },
+    {
+      "id": "ex1",
+      "categoryId": "WORKOUTS",
+      "title": "20-Min Dumbbell Complex",
+      "desc": "Clean, front squat, press & bent row back-to-back.",
+      "tags": [
+        "Dumbbells Only",
+        "20 Min",
+        "Indoor"
+      ],
+      "rating": 4,
+      "favorite": true,
+      "visited": true,
+      "visits": 7
+    },
+    {
+      "id": "nr1",
+      "categoryId": "NIGHT_RESETS",
+      "title": "4-7-8 Breathwork & Dim Lights",
+      "desc": "Dim overhead lamps and run 5 calm breathing cycles.",
+      "tags": [
+        "Zero-Screen",
+        "5-Min Reset",
+        "Pre-Sleep"
+      ],
+      "rating": 5,
+      "favorite": true,
+      "visited": true,
+      "visits": 12
+    },
+    {
+      "id": "rh1",
+      "categoryId": "RABBIT_HOLES",
+      "title": "Ahoy! — Video Game Graphics",
+      "desc": "Deep-dive video essay on early pixel shaders and dither art.",
+      "tags": [
+        "Video Essay",
+        "30-60m",
+        "Obscure Lore"
+      ],
+      "rating": 5,
+      "favorite": true,
+      "visited": true,
+      "visits": 1
+    },
+    {
+      "id": "la1",
+      "categoryId": "LIFE_ADMIN",
+      "title": "Downloads Folder Purge",
+      "desc": "Sort or delete files in Downloads older than 7 days.",
+      "tags": [
+        "Digital Cleanup",
+        "5-Min Quick",
+        "Zero-Brainpower"
+      ],
+      "rating": 4,
+      "favorite": false,
+      "visited": true,
+      "visits": 6
+    },
+    {
+      "id": "sp1",
+      "categoryId": "SOCIAL_PINGS",
+      "title": "Send a Rare Song Rec",
+      "desc": "Text a friend a track you loved this week.",
+      "tags": [
+        "Quick Text",
+        "Send a Link/Rec"
+      ],
+      "rating": 4,
+      "favorite": false,
+      "visited": true,
+      "visits": 4
+    },
+    {
+      "id": "mr1",
+      "categoryId": "MICRO_REWARDS",
+      "title": "Iced Sea Salt Latte Treat",
+      "desc": "Reward yourself after a deep focus sprint.",
+      "tags": [
+        "Under ₱300",
+        "Sweet/Drink",
+        "Guilt-Free"
+      ],
+      "rating": 5,
+      "favorite": true,
+      "visited": true,
+      "visits": 5
+    },
+    {
+      "id": "lo1",
+      "categoryId": "LOADOUTS",
+      "title": "Heavy AC Study Armor",
+      "desc": "Oversized hoodie, warm socks, ANC headphones, canvas tote.",
+      "tags": [
+        "Heavy AC/Layers",
+        "Full Study Kit"
+      ],
+      "rating": 5,
+      "favorite": true,
+      "visited": true,
+      "visits": 10
+    }
+  ],
+  "savedPresets": [],
+  "lockHistory": [],
+  "scratchpad": ""
+}
