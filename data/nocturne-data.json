@@ -1,6 +1,6 @@
 {
   "version": 5,
-  "exportedAt": "2026-11-28T00:42:41.158Z",
+  "exportedAt": "2026-11-28T00:54:30.422Z",
   "categories": [
     {
       "id": "CAFES",
@@ -395,13 +395,13 @@
         "Makati",
         "Strong AC"
       ],
-      "rating": 5,
+      "rating": 0,
       "favorite": true,
       "pinned": true,
       "visited": true,
       "visits": 4,
-      "verdict": "CORE ROTATION",
-      "notes": "Best before 11 AM. Corner bench has outlets."
+      "verdict": "",
+      "notes": ""
     },
     {
       "id": "c2",
@@ -414,10 +414,12 @@
         "Late Night",
         "QC"
       ],
-      "rating": 5,
+      "rating": 0,
       "favorite": true,
       "visited": false,
-      "visits": 0
+      "visits": 0,
+      "verdict": "",
+      "notes": ""
     },
     {
       "id": "c3",
@@ -429,10 +431,13 @@
         "Makati",
         "Strong AC"
       ],
-      "rating": 4,
+      "rating": 0,
       "favorite": false,
       "visited": true,
-      "visits": 2
+      "visits": 3,
+      "verdict": "",
+      "notes": "",
+      "lastVisitedAt": 1795827189244
     },
     {
       "id": "c4",
@@ -444,10 +449,12 @@
         "San Juan",
         "Late Night"
       ],
-      "rating": 4,
+      "rating": 0,
       "favorite": false,
       "visited": false,
-      "visits": 0
+      "visits": 0,
+      "verdict": "",
+      "notes": ""
     },
     {
       "id": "m1",
@@ -459,10 +466,12 @@
         "Melancholy",
         "Album"
       ],
-      "rating": 5,
+      "rating": 0,
       "favorite": true,
       "visited": true,
-      "visits": 10
+      "visits": 10,
+      "verdict": "",
+      "notes": ""
     },
     {
       "id": "m2",
@@ -474,10 +483,12 @@
         "Indie/Alt",
         "Playlist"
       ],
-      "rating": 4,
+      "rating": 0,
       "favorite": false,
       "visited": true,
-      "visits": 5
+      "visits": 5,
+      "verdict": "",
+      "notes": ""
     },
     {
       "id": "m3",
@@ -489,40 +500,12 @@
         "Deep Focus",
         "Playlist"
       ],
-      "rating": 4,
+      "rating": 0,
       "favorite": false,
       "visited": false,
-      "visits": 0
-    },
-    {
-      "id": "v1",
-      "categoryId": "MOVIES",
-      "title": "Blade Runner 2049",
-      "desc": "Neon noir synth spectacle with unmatched atmospheric density.",
-      "tags": [
-        "Atmospheric/Visual",
-        "Sci-Fi/Mind-Bender",
-        "Epic"
-      ],
-      "rating": 5,
-      "favorite": true,
-      "visited": true,
-      "visits": 3
-    },
-    {
-      "id": "v2",
-      "categoryId": "MOVIES",
-      "title": "Perfect Days (2023)",
-      "desc": "Quiet slice-of-life meditation on routine, trees, and cassette tapes.",
-      "tags": [
-        "Atmospheric/Visual",
-        "Quick <100m",
-        "Neo-Noir/Drama"
-      ],
-      "rating": 5,
-      "favorite": true,
-      "visited": false,
-      "visits": 0
+      "visits": 0,
+      "verdict": "",
+      "notes": ""
     },
     {
       "id": "b1",
@@ -534,10 +517,12 @@
         "Immersive",
         "Easy Read"
       ],
-      "rating": 5,
+      "rating": 0,
       "favorite": true,
       "visited": true,
-      "visits": 2
+      "visits": 2,
+      "verdict": "",
+      "notes": ""
     },
     {
       "id": "a1",
@@ -549,10 +534,12 @@
         "15-30m",
         "At Home"
       ],
-      "rating": 5,
+      "rating": 0,
       "favorite": true,
       "visited": true,
-      "visits": 8
+      "visits": 8,
+      "verdict": "",
+      "notes": ""
     },
     {
       "id": "a2",
@@ -564,10 +551,12 @@
         "Nighttime",
         "Indoor Outing"
       ],
-      "rating": 4,
+      "rating": 0,
       "favorite": false,
       "visited": false,
-      "visits": 0
+      "visits": 0,
+      "verdict": "",
+      "notes": ""
     },
     {
       "id": "f1",
@@ -579,10 +568,12 @@
         "Under 15m",
         "High-Protein"
       ],
-      "rating": 5,
+      "rating": 0,
       "favorite": true,
       "visited": true,
-      "visits": 6
+      "visits": 6,
+      "verdict": "",
+      "notes": ""
     },
     {
       "id": "s1",
@@ -594,10 +585,12 @@
         "Solo-Friendly",
         "Makati"
       ],
-      "rating": 5,
+      "rating": 0,
       "favorite": true,
       "visited": true,
-      "visits": 5
+      "visits": 5,
+      "verdict": "",
+      "notes": ""
     },
     {
       "id": "s2",
@@ -610,10 +603,12 @@
         "No-Queue",
         "QC"
       ],
-      "rating": 4,
+      "rating": 0,
       "favorite": false,
       "visited": true,
-      "visits": 4
+      "visits": 4,
+      "verdict": "",
+      "notes": ""
     },
     {
       "id": "t1",
@@ -626,10 +621,12 @@
         "Manila",
         "Air-Conditioned"
       ],
-      "rating": 5,
+      "rating": 0,
       "favorite": true,
       "visited": true,
-      "visits": 3
+      "visits": 3,
+      "verdict": "",
+      "notes": ""
     },
     {
       "id": "w1",
@@ -642,10 +639,12 @@
         "Quiet",
         "Under ₱500"
       ],
-      "rating": 5,
+      "rating": 0,
       "favorite": true,
       "visited": true,
-      "visits": 9
+      "visits": 9,
+      "verdict": "",
+      "notes": ""
     },
     {
       "id": "sh1",
@@ -657,10 +656,12 @@
         "Short Episodes",
         "Dark Fantasy"
       ],
-      "rating": 5,
+      "rating": 0,
       "favorite": true,
       "visited": true,
-      "visits": 2
+      "visits": 2,
+      "verdict": "",
+      "notes": ""
     },
     {
       "id": "g1",
@@ -672,10 +673,12 @@
         "Under 30m",
         "High Strategy"
       ],
-      "rating": 5,
+      "rating": 0,
       "favorite": true,
       "visited": true,
-      "visits": 15
+      "visits": 15,
+      "verdict": "",
+      "notes": ""
     },
     {
       "id": "p1",
@@ -686,10 +689,12 @@
         "Ink/Sketch",
         "10-Min Warmup"
       ],
-      "rating": 4,
+      "rating": 0,
       "favorite": false,
       "visited": false,
-      "visits": 0
+      "visits": 0,
+      "verdict": "",
+      "notes": ""
     },
     {
       "id": "k1",
@@ -701,10 +706,12 @@
         "Analog Only",
         "Low Brainpower"
       ],
-      "rating": 4,
+      "rating": 0,
       "favorite": false,
       "visited": true,
-      "visits": 3
+      "visits": 3,
+      "verdict": "",
+      "notes": ""
     },
     {
       "id": "ex1",
@@ -716,10 +723,12 @@
         "20 Min",
         "Indoor"
       ],
-      "rating": 4,
+      "rating": 0,
       "favorite": true,
       "visited": true,
-      "visits": 7
+      "visits": 7,
+      "verdict": "",
+      "notes": ""
     },
     {
       "id": "nr1",
@@ -731,10 +740,12 @@
         "5-Min Reset",
         "Pre-Sleep"
       ],
-      "rating": 5,
+      "rating": 0,
       "favorite": true,
       "visited": true,
-      "visits": 12
+      "visits": 12,
+      "verdict": "",
+      "notes": ""
     },
     {
       "id": "rh1",
@@ -746,10 +757,12 @@
         "30-60m",
         "Obscure Lore"
       ],
-      "rating": 5,
+      "rating": 0,
       "favorite": true,
       "visited": true,
-      "visits": 1
+      "visits": 1,
+      "verdict": "",
+      "notes": ""
     },
     {
       "id": "la1",
@@ -761,10 +774,12 @@
         "5-Min Quick",
         "Zero-Brainpower"
       ],
-      "rating": 4,
+      "rating": 0,
       "favorite": false,
       "visited": true,
-      "visits": 6
+      "visits": 6,
+      "verdict": "",
+      "notes": ""
     },
     {
       "id": "sp1",
@@ -775,10 +790,12 @@
         "Quick Text",
         "Send a Link/Rec"
       ],
-      "rating": 4,
+      "rating": 0,
       "favorite": false,
       "visited": true,
-      "visits": 4
+      "visits": 4,
+      "verdict": "",
+      "notes": ""
     },
     {
       "id": "mr1",
@@ -790,10 +807,12 @@
         "Sweet/Drink",
         "Guilt-Free"
       ],
-      "rating": 5,
+      "rating": 0,
       "favorite": true,
       "visited": true,
-      "visits": 5
+      "visits": 5,
+      "verdict": "",
+      "notes": ""
     },
     {
       "id": "lo1",
@@ -804,13 +823,21 @@
         "Heavy AC/Layers",
         "Full Study Kit"
       ],
-      "rating": 5,
+      "rating": 0,
       "favorite": true,
       "visited": true,
-      "visits": 10
+      "visits": 10,
+      "verdict": "",
+      "notes": ""
     }
   ],
   "savedPresets": [],
-  "lockHistory": [],
+  "lockHistory": [
+    {
+      "title": "Yardstick Coffee",
+      "catLabel": "☕ Cafes & Study",
+      "completedAt": 1795827189244
+    }
+  ],
   "scratchpad": ""
 }
