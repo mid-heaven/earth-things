@@ -1,6 +1,6 @@
 {
   "version": 5,
-  "exportedAt": "2026-11-28T01:01:33.808Z",
+  "exportedAt": "2026-11-28T01:01:36.693Z",
   "categories": [
     {
       "id": "CAFES",
@@ -595,23 +595,6 @@
       "notes": ""
     },
     {
-      "id": "sh1",
-      "categoryId": "SHOWS_MANHWA",
-      "title": "Cyberpunk: Edgerunners",
-      "desc": "Visceral 10-episode anime sprint through Night City.",
-      "tags": [
-        "Completed",
-        "Short Episodes",
-        "Dark Fantasy"
-      ],
-      "rating": 0,
-      "favorite": true,
-      "visited": true,
-      "visits": 2,
-      "verdict": "",
-      "notes": ""
-    },
-    {
       "id": "p1",
       "categoryId": "CREATIVE_PROMPTS",
       "title": "Ink & Wash Warmup",
@@ -624,23 +607,6 @@
       "favorite": false,
       "visited": false,
       "visits": 0,
-      "verdict": "",
-      "notes": ""
-    },
-    {
-      "id": "la1",
-      "categoryId": "LIFE_ADMIN",
-      "title": "Downloads Folder Purge",
-      "desc": "Sort or delete files in Downloads older than 7 days.",
-      "tags": [
-        "Digital Cleanup",
-        "5-Min Quick",
-        "Zero-Brainpower"
-      ],
-      "rating": 0,
-      "favorite": false,
-      "visited": true,
-      "visits": 6,
       "verdict": "",
       "notes": ""
     },
