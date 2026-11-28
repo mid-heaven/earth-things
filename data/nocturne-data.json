@@ -1,6 +1,6 @@
 {
   "version": 5,
-  "exportedAt": "2026-11-28T01:01:46.428Z",
+  "exportedAt": "2026-11-28T01:01:48.829Z",
   "categories": [
     {
       "id": "CAFES",
@@ -435,23 +435,6 @@
       "favorite": false,
       "visited": false,
       "visits": 0,
-      "verdict": "",
-      "notes": ""
-    },
-    {
-      "id": "m2",
-      "categoryId": "MUSIC",
-      "title": "Japanese City Pop 80s",
-      "desc": "Upbeat retro synth grooves for evening focus & design.",
-      "tags": [
-        "High Energy",
-        "Indie/Alt",
-        "Playlist"
-      ],
-      "rating": 0,
-      "favorite": false,
-      "visited": true,
-      "visits": 5,
       "verdict": "",
       "notes": ""
     },
