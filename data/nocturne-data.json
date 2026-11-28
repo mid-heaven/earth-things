@@ -1,6 +1,6 @@
 {
   "version": 5,
-  "exportedAt": "2026-11-28T02:31:03.361Z",
+  "exportedAt": "2026-11-28T02:32:38.636Z",
   "categories": [
     {
       "id": "CAFES",
@@ -395,7 +395,21 @@
       "favorite": false,
       "visited": false,
       "visits": 0,
-      "createdAt": 1795833063334
+      "createdAt": 1795833063334,
+      "verdict": "CORE ROTATION",
+      "link": "https://open.spotify.com/album/4TQqRcEliluExEwsmWVenF?si=tT5Im3_ATtWhR_HrwM49NQ",
+      "expectation": 4,
+      "reality": 9,
+      "notes": "",
+      "rubricScores": [
+        9,
+        4,
+        9
+      ],
+      "reviewedAt": 1795833154266,
+      "photoKey": "photo_u_1795833063334",
+      "photoFile": "photo_u_1795833063334.jpg",
+      "photoDirty": false
     }
   ],
   "savedPresets": [],
