@@ -1,6 +1,6 @@
 {
   "version": 5,
-  "exportedAt": "2026-11-28T00:54:30.422Z",
+  "exportedAt": "2026-11-28T01:01:20.450Z",
   "categories": [
     {
       "id": "CAFES",
@@ -385,24 +385,6 @@
     }
   ],
   "items": [
-    {
-      "id": "c1",
-      "categoryId": "CAFES",
-      "title": "Habitual Coffee",
-      "desc": "Minimalist concrete sanctuary with stellar pour-overs & quiet corners.",
-      "tags": [
-        "Quiet/Study",
-        "Makati",
-        "Strong AC"
-      ],
-      "rating": 0,
-      "favorite": true,
-      "pinned": true,
-      "visited": true,
-      "visits": 4,
-      "verdict": "",
-      "notes": ""
-    },
     {
       "id": "c2",
       "categoryId": "CAFES",
