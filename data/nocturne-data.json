@@ -1,6 +1,6 @@
 {
   "version": 6,
-  "exportedAt": "2026-12-03T06:33:06.320Z",
+  "exportedAt": "2026-12-03T06:33:45.653Z",
   "categories": [
     {
       "id": "CAFES",
@@ -1520,7 +1520,9 @@
       "desc": "Tetsuo’s menu is inspired by East Asian casual eats like baos, fried noodles, and Japanese-style fried chicken, served with various spices: sansho (lemon and pepper), ichimi (mild heat), and Kaneda (hot and spicy), the last aptly named after the protagonist of the cyberpunk masterpiece Akira.",
       "link": "https://www.instagram.com/tetsuo.vision?cnvx=dDZpNXd2Y21jdHIz",
       "linkLabel": "Insta",
-      "tags": [],
+      "tags": [
+        "P"
+      ],
       "rating": 4,
       "favorite": true,
       "visited": true,
@@ -1533,7 +1535,7 @@
       "expectation": 5,
       "reality": 8,
       "notes": "Their cold soba and karaage (in Kaneda) is an 8/10. Spice level is just warm, and it greatly complements the cold soba. You can never go wrong with this order. I vouch that.\n\nThe vibe is nice, and intimate. Good for a quick dinner date, not too good for barkada get-together, or prolonged conversations.",
-      "reviewedAt": 1796279586316,
+      "reviewedAt": 1796279625648,
       "lastVisitedAt": 1795958875164
     },
     {
