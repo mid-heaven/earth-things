@@ -110,7 +110,7 @@
 
       --transition: 160ms cubic-bezier(0.2, 0.8, 0.2, 1);
 
-      --thumb-fit: cover;
+      --thumb-fit: contain;
 
     }
 
@@ -1014,7 +1014,7 @@
 
     /* ========================================================================
 
-       7. FITTED THUMBNAILS & AVAILABLE POOL CARDS
+       7. UNCROPPED WHOLE-PHOTO THUMBNAILS & AVAILABLE POOL CARDS
 
        ======================================================================== */
 
@@ -1124,7 +1124,7 @@
 
     /* ========================================================================
 
-       8. REVIEWS ARCHIVE, VISITOR COMMENTS & OWNER CONSOLE
+       8. REVIEWS ARCHIVE, VISITOR COMMENTS, OWNER CONSOLE & TAG MANAGER
 
        ======================================================================== */
 
@@ -1168,8 +1168,6 @@
 
 
 
-    /* Visitor Comments & Owner Replies */
-
     .comment-list { display: flex; flex-direction: column; gap: 8px; max-height: 320px; overflow-y: auto; padding-right: 2px; }
 
     .comment-item {
@@ -1212,8 +1210,6 @@
 
 
 
-    /* Owner Console KPI Cards */
-
     .console-kpis { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; }
 
     .console-kpi {
@@ -1252,11 +1248,7 @@
 
     .tag-mgr-row:hover { border-color: var(--border-strong); }
 
-    .tag-mgr-controls {
-
-      display: flex; align-items: center; gap: 5px; flex-wrap: wrap;
-
-    }
+    .tag-mgr-controls { display: flex; align-items: center; gap: 5px; flex-wrap: wrap; }
 
 
 
@@ -1364,7 +1356,7 @@
 
     .photo-drop:hover { border-color: var(--acid); color: var(--text-primary); }
 
-    .photo-drop img { width: 100%; height: 100%; object-fit: var(--thumb-fit); display: block; cursor: zoom-in; }
+    .photo-drop img { width: 100%; height: 100%; object-fit: var(--thumb-fit, contain); display: block; cursor: zoom-in; }
 
 
 
@@ -1470,7 +1462,7 @@
 
     .bulk-thumb {
 
-      width: 64px; height: 48px; object-fit: var(--thumb-fit);
+      width: 64px; height: 48px; object-fit: var(--thumb-fit, contain);
 
       background: var(--bg-surface); border: 1px solid var(--border-subtle);
 
@@ -1490,7 +1482,7 @@
 
     }
 
-    .photo-tile img { width: 100%; height: 100%; object-fit: var(--thumb-fit); display: block; }
+    .photo-tile img { width: 100%; height: 100%; object-fit: var(--thumb-fit, contain); display: block; }
 
     .photo-tile__cap {
 
@@ -1599,8 +1591,7 @@
   </style>
 
 </head>
-
-  <body>
+<body>
 
 
 
@@ -2320,7 +2311,7 @@
 
           <h2 style="font-size: 1.2rem;">📓 Reviews &amp; Field Notes</h2>
 
-          <p style="font-size: 0.84rem; color: var(--text-secondary);">Scrapbook archive of rated spots, fitted photos, clickable links, and visitor comments.</p>
+          <p style="font-size: 0.84rem; color: var(--text-secondary);">Scrapbook archive of rated spots, uncropped photos, clickable links, and visitor comments.</p>
 
         </div>
 
@@ -2443,7 +2434,7 @@
 
               <div style="font-size: 0.76rem; font-weight: 600;">Add Card &amp; Scrapbook Photo</div>
 
-              <div style="font-size: 0.68rem;">Auto-compressed · fits all cards</div>
+              <div style="font-size: 0.68rem;">Auto-compressed · full uncropped picture</div>
 
             </div>
 
@@ -2927,7 +2918,7 @@
 
 
 
-  <!-- Owner Management Console Modal (Password Protected) -->
+  <!-- Owner Management Console Modal (Password Protected + Built-In Tag Manager) -->
 
   <div id="modal-console" class="modal-backdrop hidden" onclick="backdropClose(event, 'modal-console')">
 
@@ -2939,7 +2930,7 @@
 
           <strong class="font-pixel" style="font-size: 0.82rem; color: var(--gold);">🛡️ OWNER CONSOLE</strong>
 
-          <p style="font-size: 0.74rem; color: var(--text-muted);">Control Visitor View, moderate comments, manage password security &amp; sync your retained token.</p>
+          <p style="font-size: 0.74rem; color: var(--text-muted);">Control Visitor View, moderate comments, organize tags &amp; manage password + retained token.</p>
 
         </div>
 
@@ -2975,12 +2966,11 @@
 
         <button id="con-tab-overview" class="tab-btn is-active" onclick="switchConsoleTab('OVERVIEW')">🎛️ Visitor &amp; Access</button>
 
-       <button id="con-tab-comments" class="tab-btn" onclick="switchConsoleTab('COMMENTS')">💬 Moderate Comments</button>
+        <button id="con-tab-comments" class="tab-btn" onclick="switchConsoleTab('COMMENTS')">💬 Moderate Comments</button>
 
         <button id="con-tab-tags" class="tab-btn" onclick="switchConsoleTab('TAGS')">🏷️ Tag Manager</button>
 
         <button id="con-tab-security" class="tab-btn" onclick="switchConsoleTab('SECURITY')">🔐 Password &amp; Token</button>
-
 
       </div>
 
@@ -3024,7 +3014,7 @@
 
         <div>
 
-          <label style="font-size: 0.72rem; color: var(--text-muted); display: block; margin-bottom: 4px;">Optional Comment Webhook URL (e.g. Formspree / Discord / Apps Script — relays visitor notes to you)</label>
+          <label style="font-size: 0.72rem; color: var(--text-muted); display: block; margin-bottom: 4px;">Optional Comment Webhook URL (Formspree / Discord / Apps Script — relays visitor notes)</label>
 
           <input id="con-webhook" class="input" type="url" placeholder="https://..." onchange="saveOwnerSettings()">
 
@@ -3064,7 +3054,7 @@
 
 
 
-     <!-- CONSOLE TAB: TAG MANAGER -->
+      <!-- CONSOLE TAB 3: TAG MANAGER -->
 
       <div id="con-pane-tags" class="hidden" style="display: flex; flex-direction: column; gap: 10px;">
 
@@ -3112,7 +3102,7 @@
 
 
 
-      <!-- CONSOLE TAB 3: SECURITY & RETAINED TOKEN -->
+      <!-- CONSOLE TAB 4: SECURITY & RETAINED TOKEN -->
 
       <div id="con-pane-security" class="hidden" style="display: flex; flex-direction: column; gap: 12px;">
 
@@ -3274,7 +3264,7 @@
 
             <label style="font-size: 0.74rem; color: var(--text-muted); display: block; margin-bottom: 4px;">Custom Link Button Label (optional)</label>
 
-            <input id="add-link-label" class="input" type="text" placeholder="e.g. Open Maps, Listen">
+            <input id="add-link-label" class="input" type="text" placeholder="e.g. Maps, Listen">
 
           </div>
 
@@ -3400,7 +3390,7 @@
 
           <p style="font-size: 0.78rem; color: var(--text-secondary);">
 
-            Upload or paste <strong>JSON</strong> or <strong>CSV</strong> entries with full reviews (rating, verdict, field notes, expectation, reality, tags, links, visited, favorites). Merges cleanly without wiping existing items.
+            Upload or paste <strong>JSON</strong> or <strong>CSV</strong> entries with full reviews or clean options (rating, verdict, field notes, expectation, reality, tags, links, visited, favorites). Merges cleanly without wiping existing items.
 
           </p>
 
@@ -3424,7 +3414,7 @@
 
             <label style="font-size: 0.72rem; color: var(--text-muted); display: block; margin-bottom: 4px;">Or paste JSON / CSV directly:</label>
 
-            <textarea id="bulk-upload-text" class="textarea font-mono" style="font-size: 0.76rem;" rows="6" placeholder='[{"title":"Habitual Coffee","categoryId":"CAFES","desc":"Minimalist pour-over","tags":["Makati","Quiet/Study"],"rating":5,"verdict":"CORE ROTATION","link":"https://maps.google.com","notes":"Best before 11 AM."}]' oninput="previewBulkUploadText(this.value)"></textarea>
+            <textarea id="bulk-upload-text" class="textarea font-mono" style="font-size: 0.76rem;" rows="6" placeholder='[{"title":"Habitual Coffee","categoryId":"CAFES","desc":"Minimalist pour-over","tags":["Makati","Quiet/Study"],"rating":5,"verdict":"CORE ROTATION","link":"https://maps.google.com","linkLabel":"Maps","notes":"Best before 11 AM."}]' oninput="previewBulkUploadText(this.value)"></textarea>
 
           </div>
 
@@ -3844,7 +3834,7 @@
 
 
 
-  <!-- Clean Settings Modal (Quietly houses CRT, Fit, Shortcuts, Local Backup & GitHub Sync/Export) -->
+  <!-- Clean Settings Modal -->
 
   <div id="modal-settings" class="modal-backdrop hidden" onclick="backdropClose(event, 'modal-settings')">
 
@@ -3882,7 +3872,7 @@
 
           <span>🖼️ Card Thumbnail Fit Style</span>
 
-         <select id="set-thumb-fit" class="select" style="width: auto; padding: 4px 8px; font-size: 0.78rem;" onchange="setThumbFit(this.value)">
+          <select id="set-thumb-fit" class="select" style="width: auto; padding: 4px 8px; font-size: 0.78rem;" onchange="setThumbFit(this.value)">
 
             <option value="contain" selected>Contain (Whole Photo — Uncropped)</option>
 
@@ -3966,7 +3956,7 @@
 
               <p style="font-size: 0.76rem; color: var(--text-secondary);">
 
-                Packages a clean, ready-to-upload repository containing <code>index.html</code> (tokens stripped), <code>data/nocturne-data.json</code> (including comments &amp; hashed console config), all compressed <code>assets/photos/*.jpg</code>, and <code>README.md</code>.
+                Packages a clean, ready-to-upload repository containing <code>index.html</code> (tokens stripped), <code>data/nocturne-data.json</code> (including comments, custom tag categories &amp; hashed console config), all compressed <code>assets/photos/*.jpg</code>, and <code>README.md</code>.
 
               </p>
 
@@ -4274,11 +4264,11 @@
 
     const INITIAL_ITEMS = [
 
-      { id: "c1", categoryId: "CAFES", title: "Habitual Coffee", desc: "Minimalist concrete sanctuary with stellar pour-overs & quiet corners.", tags: ["Quiet/Study", "Makati", "Strong AC"], rating: 5, favorite: true, pinned: true, visited: true, visits: 4, verdict: "CORE ROTATION", notes: "Best before 11 AM. Corner bench has outlets.", link: "https://maps.google.com/?q=Habitual+Coffee+Makati" },
+      { id: "c1", categoryId: "CAFES", title: "Habitual Coffee", desc: "Minimalist concrete sanctuary with stellar pour-overs & quiet corners.", tags: ["Quiet/Study", "Makati", "Strong AC"], rating: 5, favorite: true, pinned: true, visited: true, visits: 4, verdict: "CORE ROTATION", notes: "Best before 11 AM. Corner bench has outlets.", link: "https://maps.google.com/?q=Habitual+Coffee+Makati", linkLabel: "Maps" },
 
-      { id: "c2", categoryId: "CAFES", title: "Resonate Coffee", desc: "Moody dim lighting, house Hojicha & Strawberry Matcha, late-night study tables.", tags: ["Moody Lighting", "Non-Coffee Friendly", "Late Night", "QC"], rating: 5, favorite: true, visited: false, visits: 0, link: "https://maps.google.com/?q=Resonate+Coffee+Quezon+City" },
+      { id: "c2", categoryId: "CAFES", title: "Resonate Coffee", desc: "Moody dim lighting, house Hojicha & Strawberry Matcha, late-night study tables.", tags: ["Moody Lighting", "Non-Coffee Friendly", "Late Night", "QC"], rating: 5, favorite: true, visited: false, visits: 0, link: "https://maps.google.com/?q=Resonate+Coffee+Quezon+City", linkLabel: "Maps" },
 
-      { id: "c3", categoryId: "CAFES", title: "Yardstick Coffee", desc: "Bright minimalist design, strong cold brews, reliable WiFi.", tags: ["Quiet/Study", "Makati", "Strong AC"], rating: 4, favorite: false, visited: true, visits: 2, link: "https://maps.google.com/?q=Yardstick+Coffee+Makati" },
+      { id: "c3", categoryId: "CAFES", title: "Yardstick Coffee", desc: "Bright minimalist design, strong cold brews, reliable WiFi.", tags: ["Quiet/Study", "Makati", "Strong AC"], rating: 4, favorite: false, visited: true, visits: 2, link: "https://maps.google.com/?q=Yardstick+Coffee+Makati", linkLabel: "Maps" },
 
       { id: "c4", categoryId: "CAFES", title: "Single Origin", desc: "Spacious seating, great non-coffee teas & warm ambient jazz.", tags: ["Non-Coffee Friendly", "San Juan", "Late Night"], rating: 4, favorite: false, visited: false, visits: 0 },
 
@@ -4300,13 +4290,13 @@
 
       { id: "f1", categoryId: "MEALS", title: "Garlic Butter Egg Rice Bowl", desc: "10-minute skillet bowl with crispy fried eggs & furikake.", tags: ["Stovetop-Only", "Under 15m", "High-Protein"], rating: 5, favorite: true, visited: true, visits: 6 },
 
-      { id: "s1", categoryId: "FOOD_SPOTS", title: "Mendokoro Ramenba", desc: "Counter-only rich tonkotsu ramen experience.", tags: ["₱₱", "Solo-Friendly", "Makati"], rating: 5, favorite: true, visited: true, visits: 5, link: "https://maps.google.com/?q=Mendokoro+Ramenba+Makati" },
+      { id: "s1", categoryId: "FOOD_SPOTS", title: "Mendokoro Ramenba", desc: "Counter-only rich tonkotsu ramen experience.", tags: ["₱₱", "Solo-Friendly", "Makati"], rating: 5, favorite: true, visited: true, visits: 5, link: "https://maps.google.com/?q=Mendokoro+Ramenba+Makati", linkLabel: "Maps" },
 
       { id: "s2", categoryId: "FOOD_SPOTS", title: "Marugame Udon", desc: "Fast-casual self-serve hot udon and crispy tempura.", tags: ["₱", "Solo-Friendly", "No-Queue", "QC"], rating: 4, favorite: false, visited: true, visits: 4 },
 
-      { id: "t1", categoryId: "CULTURE_THRIFT", title: "Hub: Make Lab / Escolta", desc: "Artisan indie pop-ups, vintage vinyl, and heritage coffee.", tags: ["Thrift/Ukay", "Bookstore", "Manila", "Air-Conditioned"], rating: 5, favorite: true, visited: true, visits: 3, link: "https://maps.google.com/?q=Hub+Make+Lab+Escolta+Manila" },
+      { id: "t1", categoryId: "CULTURE_THRIFT", title: "Hub: Make Lab / Escolta", desc: "Artisan indie pop-ups, vintage vinyl, and heritage coffee.", tags: ["Thrift/Ukay", "Bookstore", "Manila", "Air-Conditioned"], rating: 5, favorite: true, visited: true, visits: 3, link: "https://maps.google.com/?q=Hub+Make+Lab+Escolta+Manila", linkLabel: "Maps" },
 
-      { id: "w1", categoryId: "NIGHT_WALKS", title: "Salcedo Park Evening Loop", desc: "Shaded tree-lined perimeter walk after 8 PM.", tags: ["After Sunset", "Solo", "Quiet", "Under ₱500"], rating: 5, favorite: true, visited: true, visits: 9, link: "https://maps.google.com/?q=Jaime+Velasquez+Park+Salcedo+Makati" },
+      { id: "w1", categoryId: "NIGHT_WALKS", title: "Salcedo Park Evening Loop", desc: "Shaded tree-lined perimeter walk after 8 PM.", tags: ["After Sunset", "Solo", "Quiet", "Under ₱500"], rating: 5, favorite: true, visited: true, visits: 9, link: "https://maps.google.com/?q=Jaime+Velasquez+Park+Salcedo+Makati", linkLabel: "Maps" },
 
       { id: "sh1", categoryId: "SHOWS_MANHWA", title: "Cyberpunk: Edgerunners", desc: "Visceral 10-episode anime sprint through Night City.", tags: ["Completed", "Short Episodes", "Dark Fantasy"], rating: 5, favorite: true, visited: true, visits: 2 },
 
@@ -4374,6 +4364,8 @@
 
       comments: [],
 
+      tagFacets: {},
+
       ownerConfig: {
 
         passwordHash: "",
@@ -4409,8 +4401,6 @@
       chipSearch: "",
 
       openFacets: { AREA: true, LOCATION: true, MOOD: true },
-
-      tagFacets: {},
 
       savedPresets: [],
 
@@ -4472,7 +4462,7 @@
 
       theme: "dark",
 
-     thumbFit: "contain",
+      thumbFit: "contain",
 
       crtEnabled: false,
 
@@ -5351,7 +5341,7 @@
     });
         /* ========================================================================
 
-       5. ACCESS MODE, THEME, THUMBNAIL FIT & PERSISTENCE (WITH TOKEN RETENTION)
+       5. ACCESS MODE, THEME, UNCROPPED THUMBNAIL FIT & PERSISTENCE
 
        ======================================================================== */
 
@@ -5457,7 +5447,7 @@
 
 
 
-   function setThumbFit(fit) {
+    function setThumbFit(fit) {
 
       state.thumbFit = fit === "cover" ? "cover" : "contain";
 
@@ -5477,15 +5467,13 @@
 
 
 
-
-
     function toggleThumbFit() {
 
       playSFX("click");
 
       setThumbFit(state.thumbFit === "cover" ? "contain" : "cover");
 
-      showToast(state.thumbFit === "cover" ? "🖼️ Card thumbnails set to Cover (fill frame)" : "🖼️ Card thumbnails set to Full Photo (contain)");
+      showToast(state.thumbFit === "cover" ? "🖼️ Card thumbnails set to Cover (fill frame)" : "🖼️ Card thumbnails set to Full Photo (uncropped)");
 
     }
 
@@ -5687,8 +5675,6 @@
 
           state.lockedMission = d.lockedMission || null;
 
-
-
           state.lockHistory = Array.isArray(d.lockHistory) ? d.lockHistory : [];
 
           state.scratchpad = d.scratchpad || "";
@@ -5701,6 +5687,8 @@
 
           state.comments = [];
 
+          state.tagFacets = {};
+
         }
 
 
@@ -5709,7 +5697,7 @@
 
         applyTheme(savedTheme === "light" ? "light" : "dark");
 
-         setThumbFit(localStorage.getItem("nocturne_thumb_fit_v2") || "contain");
+        setThumbFit(localStorage.getItem("nocturne_thumb_fit_v2") || "contain");
 
         toggleCRT(localStorage.getItem("nocturne_crt") === "1");
 
@@ -5742,8 +5730,6 @@
         populateGitHubInputs();
 
 
-
-        /* Determine initial Owner vs Visitor mode */
 
         const params = new URLSearchParams(location.search);
 
@@ -5787,7 +5773,7 @@
 
     /* ========================================================================
 
-       6. DAILY PULSE, ENERGY CHECK-IN & FACETED FILTERS
+       6. DAILY PULSE, ENERGY CHECK-IN & TAG-AWARE FACETED FILTERS
 
        ======================================================================== */
 
@@ -5873,7 +5859,7 @@
 
 
 
-   function classifyChip(chip) {
+    function classifyChip(chip) {
 
       const override = state.tagFacets?.[String(chip || "").toLowerCase()];
 
@@ -6197,8 +6183,6 @@
 
 
 
-    /* Saved Custom Presets */
-
     function renderSavedPresets() {
 
       const wrap = document.getElementById("saved-presets-wrap");
@@ -6343,7 +6327,7 @@
 
     /* ========================================================================
 
-       7. MAIN RENDERING: RAIL, ACTIVE BAR, POOL (FITTED THUMBNAILS + LINK BTNS)
+       7. MAIN RENDERING: RAIL, ACTIVE BAR, POOL (UNCROPPED PHOTOS + LINK BTNS)
 
        ======================================================================== */
 
@@ -6822,8 +6806,6 @@
       grid.appendChild(frag);
 
 
-
-      /* Hydrate fitted card thumbnails asynchronously without blocking card paint */
 
       for (const { item, thumbEl } of thumbTargets) {
 
@@ -7985,7 +7967,7 @@
 
         document.getElementById("j-photo-actions").classList.remove("hidden");
 
-        showToast("📸 Photo compressed — fits all cards automatically!");
+        showToast("📸 Photo compressed — displays uncropped on all cards!");
 
       } catch (_) { showToast("Could not process image."); }
 
@@ -8562,7 +8544,10 @@
       grid.appendChild(frag);
 
     }
-        /* ========================================================================
+
+
+
+    /* ========================================================================
 
        10. VISITOR CARD READER, CARD COMMENTS & VILLAGE GUESTBOOK
 
@@ -9176,8 +9161,6 @@
 
 
 
-    /* Owner Comment Moderation Controls */
-
     function toggleCommentApprove(cid) {
 
       if (isVisitorMode()) return;
@@ -9309,12 +9292,9 @@
       }
 
     }
+        /* ========================================================================
 
-
-
-    /* ========================================================================
-
-       11. PASSWORD-PROTECTED OWNER CONSOLE
+       11. PASSWORD-PROTECTED OWNER CONSOLE & BUILT-IN TAG MANAGER
 
        ======================================================================== */
 
@@ -9502,6 +9482,8 @@
 
       renderConsoleComments();
 
+      renderConsoleTags();
+
       renderConsoleSecurity();
 
       switchConsoleTab("OVERVIEW");
@@ -9512,7 +9494,7 @@
 
 
 
-   function switchConsoleTab(tab) {
+    function switchConsoleTab(tab) {
 
       ["OVERVIEW", "COMMENTS", "TAGS", "SECURITY"].forEach(k => {
 
@@ -9529,8 +9511,6 @@
       if (tab === "SECURITY") renderConsoleSecurity();
 
     }
-
-
 
 
 
@@ -9654,13 +9634,7 @@
 
 
 
-      if (newCatSel && !newCatSel.dataset.loaded) {
-
-        newCatSel.innerHTML = state.categories.map(c => `<option value="${c.id}">${c.icon} ${esc(c.name)}</option>`).join("");
-
-        newCatSel.dataset.loaded = "1";
-
-      } else if (newCatSel) {
+      if (newCatSel) {
 
         const curC = newCatSel.value;
 
@@ -9669,8 +9643,6 @@
         if ([...newCatSel.options].some(o => o.value === curC)) newCatSel.value = curC;
 
       }
-
-
 
       if (newFacetSel && !newFacetSel.options.length) {
 
@@ -10030,6 +10002,32 @@
 
     function renderConsoleSecurity() {
 
+      const pill = document.getElementById("con-token-pill");
+
+      if (!pill) return;
+
+      if (hasGitHubReady()) {
+
+        pill.className = "pill pill--acid";
+
+        pill.textContent = `✓ Retained (${state.ghConfig.owner}/${state.ghConfig.repo})`;
+
+      } else if (state.ghConfig.token) {
+
+        pill.className = "pill pill--gold";
+
+        pill.textContent = "Token retained (add user/repo)";
+
+      } else {
+
+        pill.className = "pill";
+
+        pill.textContent = "No token saved yet";
+
+      }
+
+    }
+
 
 
     function saveOwnerSettings() {
@@ -10183,7 +10181,10 @@
         .catch(() => showToast("Share URL: " + shareUrl));
 
     }
-        /* ========================================================================
+
+
+
+    /* ========================================================================
 
        12. ADD STUDIO (SINGLE WITH PHOTO & LINK, BULK ADD, UPLOAD & CATEGORY)
 
@@ -10875,27 +10876,23 @@
 
               tags: ["Makati", "Quiet/Study", "Non-Coffee Friendly"],
 
-              rating: 5,
+              rating: 0,
 
-              verdict: "CORE ROTATION",
+              verdict: "",
 
-              expectation: 7,
+              visited: false,
 
-              reality: 9,
+              visits: 0,
 
-              visited: true,
-
-              visits: 2,
-
-              favorite: true,
+              favorite: false,
 
               pinned: false,
 
               link: "https://maps.google.com/?q=Odd+Cafe+Makati",
 
-              linkLabel: "Open Maps",
+              linkLabel: "Maps",
 
-              notes: "Go on weekday mornings for the window counter."
+              notes: ""
 
             }
 
@@ -10911,9 +10908,9 @@
 
         content = [
 
-          "title,categoryId,desc,tags,rating,verdict,expectation,reality,visited,visits,favorite,pinned,link,linkLabel,notes",
+          "title,categoryId,desc,tags,rating,verdict,visited,visits,favorite,pinned,link,linkLabel,notes",
 
-          '"Odd Cafe","CAFES","Bright minimal cafe in Makati","Makati; Quiet/Study; Non-Coffee Friendly",5,"CORE ROTATION",7,9,true,2,true,false,"https://maps.google.com/?q=Odd+Cafe+Makati","Open Maps","Go on weekday mornings for the window counter."'
+          '"Odd Cafe","CAFES","Bright minimal cafe in Makati","Makati; Quiet/Study; Non-Coffee Friendly",0,"",false,0,false,false,"https://maps.google.com/?q=Odd+Cafe+Makati","Maps",""'
 
         ].join("\n");
 
@@ -11897,7 +11894,7 @@
 
       return {
 
-        version: 6,
+        version: 7,
 
         exportedAt: new Date().toISOString(),
 
@@ -12465,11 +12462,12 @@
 
       }
 
-       if (d.tagFacets && typeof d.tagFacets === "object") state.tagFacets = d.tagFacets;
+      if (d.tagFacets && typeof d.tagFacets === "object") state.tagFacets = d.tagFacets;
 
       if (Array.isArray(d.savedPresets)) state.savedPresets = d.savedPresets;
 
       if (Array.isArray(d.lockHistory)) state.lockHistory = d.lockHistory;
+
       if (typeof d.scratchpad === "string") state.scratchpad = d.scratchpad;
 
     }
@@ -12596,7 +12594,7 @@
 
           { name: "data/nocturne-data.json", data: JSON.stringify(buildExportPayload(), null, 2) },
 
-          { name: "README.md", data: "# Nocturne Board\n\nHosted with GitHub Pages.\n- Public visitors open the site in **Visitor View** where they can browse cards, click links, roll decisions, and leave comments.\n- Click **Console** to unlock the password-protected **Owner Console**.\n" }
+          { name: "README.md", data: "# Nocturne Board\n\nHosted with GitHub Pages.\n- Public visitors open the site in **Visitor View** where they can browse cards, view uncropped photos, click card links, roll decisions, and leave comments.\n- Click **Console** to unlock the password-protected **Owner Console** (includes Tag Manager & Comment Moderation).\n" }
 
         ];
 
