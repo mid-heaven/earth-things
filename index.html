@@ -1230,6 +1230,36 @@
 
 
 
+    .tag-mgr-list {
+
+      display: flex; flex-direction: column; gap: 6px;
+
+      max-height: 340px; overflow-y: auto; padding-right: 2px;
+
+    }
+
+    .tag-mgr-row {
+
+      display: flex; align-items: center; justify-content: space-between;
+
+      gap: 8px; flex-wrap: wrap;
+
+      padding: 8px 10px; border-radius: var(--radius-sm);
+
+      background: var(--bg-inset); border: 1px solid var(--border-subtle);
+
+    }
+
+    .tag-mgr-row:hover { border-color: var(--border-strong); }
+
+    .tag-mgr-controls {
+
+      display: flex; align-items: center; gap: 5px; flex-wrap: wrap;
+
+    }
+
+
+
     /* ========================================================================
 
        9. MODALS, DRAWERS, LIGHTBOX, WHEEL, COMBO, DUEL, BULK & SYNC
@@ -2945,9 +2975,12 @@
 
         <button id="con-tab-overview" class="tab-btn is-active" onclick="switchConsoleTab('OVERVIEW')">🎛️ Visitor &amp; Access</button>
 
-        <button id="con-tab-comments" class="tab-btn" onclick="switchConsoleTab('COMMENTS')">💬 Moderate Comments</button>
+       <button id="con-tab-comments" class="tab-btn" onclick="switchConsoleTab('COMMENTS')">💬 Moderate Comments</button>
+
+        <button id="con-tab-tags" class="tab-btn" onclick="switchConsoleTab('TAGS')">🏷️ Tag Manager</button>
 
         <button id="con-tab-security" class="tab-btn" onclick="switchConsoleTab('SECURITY')">🔐 Password &amp; Token</button>
+
 
       </div>
 
@@ -3026,6 +3059,54 @@
         </div>
 
         <div id="con-comment-list" class="comment-list" style="max-height: 360px;"></div>
+
+      </div>
+
+
+
+     <!-- CONSOLE TAB: TAG MANAGER -->
+
+      <div id="con-pane-tags" class="hidden" style="display: flex; flex-direction: column; gap: 10px;">
+
+        <div style="display: grid; grid-template-columns: 1fr auto; gap: 8px;">
+
+          <input id="con-tag-search" class="input" style="padding: 6px 9px; font-size: 0.8rem;" type="text" placeholder="Search tags..." oninput="renderConsoleTags()">
+
+          <select id="con-tag-facet-filter" class="select" style="width: auto; padding: 6px 8px; font-size: 0.78rem;" onchange="renderConsoleTags()">
+
+            <option value="ALL">All Sidebar Groups</option>
+
+          </select>
+
+        </div>
+
+
+
+        <form onsubmit="createCustomTagFromConsole(event)" style="display: grid; grid-template-columns: 1.2fr 1fr 1fr auto; gap: 6px; padding: 9px 10px; border-radius: var(--radius-sm); background: var(--bg-inset); border: 1px solid var(--border-subtle);">
+
+          <input id="con-new-tag-name" class="input" style="padding: 6px 8px; font-size: 0.78rem;" type="text" placeholder="New tag (e.g. Poblacion)" required>
+
+          <select id="con-new-tag-cat" class="select" style="padding: 6px 7px; font-size: 0.76rem;" title="Board category to attach default chip"></select>
+
+          <select id="con-new-tag-facet" class="select" style="padding: 6px 7px; font-size: 0.76rem;" title="Sidebar filter group"></select>
+
+          <button class="btn btn--primary btn--sm" type="submit">+ Add</button>
+
+        </form>
+
+
+
+        <div style="display: flex; align-items: center; justify-content: space-between; gap: 8px; font-size: 0.74rem; color: var(--text-muted);">
+
+          <span id="con-tag-summary">0 tags</span>
+
+          <span>Change sidebar group, rename/merge, or delete globally</span>
+
+        </div>
+
+
+
+        <div id="con-tag-list" class="tag-mgr-list"></div>
 
       </div>
 
@@ -4329,6 +4410,8 @@
 
       openFacets: { AREA: true, LOCATION: true, MOOD: true },
 
+      tagFacets: {},
+
       savedPresets: [],
 
       rollAlgorithm: "PURE_RANDOM",
@@ -5510,6 +5593,8 @@
 
           ownerConfig: state.ownerConfig,
 
+          tagFacets: state.tagFacets,
+
           savedPresets: state.savedPresets,
 
           lockedMission: state.lockedMission,
@@ -5596,9 +5681,13 @@
 
           }
 
+          state.tagFacets = (d.tagFacets && typeof d.tagFacets === "object") ? d.tagFacets : {};
+
           state.savedPresets = Array.isArray(d.savedPresets) ? d.savedPresets : [];
 
           state.lockedMission = d.lockedMission || null;
+
+
 
           state.lockHistory = Array.isArray(d.lockHistory) ? d.lockHistory : [];
 
@@ -5784,7 +5873,11 @@
 
 
 
-    function classifyChip(chip) {
+   function classifyChip(chip) {
+
+      const override = state.tagFacets?.[String(chip || "").toLowerCase()];
+
+      if (override && FACET_DEFS.some(d => d.id === override)) return override;
 
       for (const def of FACET_DEFS) {
 
@@ -9419,9 +9512,9 @@
 
 
 
-    function switchConsoleTab(tab) {
+   function switchConsoleTab(tab) {
 
-      ["OVERVIEW", "COMMENTS", "SECURITY"].forEach(k => {
+      ["OVERVIEW", "COMMENTS", "TAGS", "SECURITY"].forEach(k => {
 
         document.getElementById(`con-tab-${k.toLowerCase()}`)?.classList.toggle("is-active", tab === k);
 
@@ -9431,9 +9524,13 @@
 
       if (tab === "COMMENTS") renderConsoleComments();
 
+      if (tab === "TAGS") renderConsoleTags();
+
       if (tab === "SECURITY") renderConsoleSecurity();
 
     }
+
+
 
 
 
@@ -9485,33 +9582,453 @@
 
 
 
-    function renderConsoleSecurity() {
+    function getAllTagsMeta() {
 
-      const pill = document.getElementById("con-token-pill");
+      const map = new Map();
 
-      if (!pill) return;
+      const ensure = (t) => {
 
-      if (hasGitHubReady()) {
+        const clean = String(t || "").trim();
 
-        pill.className = "pill pill--acid";
+        if (!clean) return null;
 
-        pill.textContent = `✓ Retained (${state.ghConfig.owner}/${state.ghConfig.repo})`;
+        if (!map.has(clean)) map.set(clean, { tag: clean, count: 0, cats: [] });
 
-      } else if (state.ghConfig.token) {
+        return map.get(clean);
 
-        pill.className = "pill pill--gold";
+      };
 
-        pill.textContent = "Token retained (add user/repo)";
+      state.categories.forEach(c => {
 
-      } else {
+        (c.chips || []).forEach(ch => {
 
-        pill.className = "pill";
+          const entry = ensure(ch);
 
-        pill.textContent = "No token saved yet";
+          if (entry && !entry.cats.includes(c.name)) entry.cats.push(c.name);
+
+        });
+
+      });
+
+      state.items.forEach(it => {
+
+        (it.tags || []).forEach(t => {
+
+          const entry = ensure(t);
+
+          if (entry) entry.count++;
+
+        });
+
+      });
+
+      return Array.from(map.values()).sort((a, b) => b.count - a.count || a.tag.localeCompare(b.tag));
+
+    }
+
+
+
+    function renderConsoleTags() {
+
+      const facetFilter = document.getElementById("con-tag-facet-filter");
+
+      const newCatSel = document.getElementById("con-new-tag-cat");
+
+      const newFacetSel = document.getElementById("con-new-tag-facet");
+
+      const listEl = document.getElementById("con-tag-list");
+
+      const sumEl = document.getElementById("con-tag-summary");
+
+      if (!facetFilter || !listEl) return;
+
+
+
+      const prevFacet = facetFilter.value || "ALL";
+
+      facetFilter.innerHTML = `<option value="ALL">All Sidebar Groups</option>` +
+
+        FACET_DEFS.map(f => `<option value="${f.id}">${f.label}</option>`).join("");
+
+      if ([...facetFilter.options].some(o => o.value === prevFacet)) facetFilter.value = prevFacet;
+
+
+
+      if (newCatSel && !newCatSel.dataset.loaded) {
+
+        newCatSel.innerHTML = state.categories.map(c => `<option value="${c.id}">${c.icon} ${esc(c.name)}</option>`).join("");
+
+        newCatSel.dataset.loaded = "1";
+
+      } else if (newCatSel) {
+
+        const curC = newCatSel.value;
+
+        newCatSel.innerHTML = state.categories.map(c => `<option value="${c.id}">${c.icon} ${esc(c.name)}</option>`).join("");
+
+        if ([...newCatSel.options].some(o => o.value === curC)) newCatSel.value = curC;
 
       }
 
+
+
+      if (newFacetSel && !newFacetSel.options.length) {
+
+        newFacetSel.innerHTML = FACET_DEFS.map(f => `<option value="${f.id}">${f.label}</option>`).join("");
+
+      }
+
+
+
+      const q = (document.getElementById("con-tag-search")?.value || "").toLowerCase().trim();
+
+      const targetFacet = facetFilter.value;
+
+      const allTags = getAllTagsMeta();
+
+      const filtered = allTags.filter(meta => {
+
+        if (q && !meta.tag.toLowerCase().includes(q)) return false;
+
+        if (targetFacet !== "ALL" && classifyChip(meta.tag) !== targetFacet) return false;
+
+        return true;
+
+      });
+
+
+
+      if (sumEl) sumEl.textContent = `Showing ${filtered.length} of ${allTags.length} tags`;
+
+      listEl.innerHTML = "";
+
+      if (!filtered.length) {
+
+        listEl.innerHTML = `<p style="font-size:0.8rem;color:var(--text-muted);text-align:center;padding:12px 0;">No matching tags found.</p>`;
+
+        return;
+
+      }
+
+
+
+      const facetOptsHtml = `<option value="">Auto (Default)</option>` +
+
+        FACET_DEFS.map(f => `<option value="${f.id}">${f.label}</option>`).join("");
+
+
+
+      filtered.forEach(meta => {
+
+        const curFacet = classifyChip(meta.tag);
+
+        const hasOverride = Boolean(state.tagFacets?.[meta.tag.toLowerCase()]);
+
+        const row = document.createElement("div");
+
+        row.className = "tag-mgr-row";
+
+
+
+        const left = document.createElement("div");
+
+        left.style.cssText = "display:flex;align-items:center;gap:6px;flex-wrap:wrap;min-width:0;";
+
+        left.innerHTML = `
+
+          <strong style="font-size:0.82rem;">${esc(meta.tag)}</strong>
+
+          <span class="pill" style="font-size:0.64rem;padding:1px 6px;">${meta.count} card${meta.count === 1 ? "" : "s"}</span>
+
+          ${hasOverride ? `<span class="pill pill--acid" style="font-size:0.62rem;padding:1px 6px;">Custom Group</span>` : ""}`;
+
+
+
+        const controls = document.createElement("div");
+
+        controls.className = "tag-mgr-controls";
+
+
+
+        const sel = document.createElement("select");
+
+        sel.className = "select";
+
+        sel.style.cssText = "width:auto;padding:4px 7px;font-size:0.74rem;";
+
+        sel.title = "Sidebar Filter Group";
+
+        sel.innerHTML = facetOptsHtml;
+
+        sel.value = hasOverride ? state.tagFacets[meta.tag.toLowerCase()] : curFacet;
+
+        sel.addEventListener("change", () => setTagFacet(meta.tag, sel.value));
+
+
+
+        const renBtn = document.createElement("button");
+
+        renBtn.type = "button";
+
+        renBtn.className = "btn btn--ghost btn--xs";
+
+        renBtn.textContent = "✏️ Rename";
+
+        renBtn.addEventListener("click", () => renameTagGlobal(meta.tag));
+
+
+
+        const delBtn = document.createElement("button");
+
+        delBtn.type = "button";
+
+        delBtn.className = "btn btn--ghost btn--xs";
+
+        delBtn.style.color = "var(--coral)";
+
+        delBtn.textContent = "🗑️ Delete";
+
+        delBtn.addEventListener("click", () => deleteTagGlobal(meta.tag));
+
+
+
+        controls.append(sel, renBtn, delBtn);
+
+        row.append(left, controls);
+
+        listEl.appendChild(row);
+
+      });
+
     }
+
+
+
+    function setTagFacet(tag, facetId) {
+
+      if (!state.isOwnerUnlocked) return;
+
+      const key = String(tag || "").toLowerCase();
+
+      state.tagFacets = state.tagFacets || {};
+
+      if (!facetId) {
+
+        delete state.tagFacets[key];
+
+      } else {
+
+        state.tagFacets[key] = facetId;
+
+        state.openFacets[facetId] = true;
+
+      }
+
+      saveData();
+
+      renderFilterChips();
+
+      renderConsoleTags();
+
+      playSFX("click");
+
+      const def = FACET_DEFS.find(f => f.id === facetId);
+
+      showToast(def ? `🏷️ Moved "${tag}" to ${def.label}` : `🏷️ Reset "${tag}" to default group`);
+
+      maybeAutoPush(`Move tag category: ${tag}`);
+
+    }
+
+
+
+    function renameTagGlobal(oldTag) {
+
+      if (!state.isOwnerUnlocked) return;
+
+      const input = window.prompt(`Rename "${oldTag}" (entering an existing tag merges them):`, oldTag);
+
+      if (input === null) return;
+
+      const newTag = input.trim();
+
+      if (!newTag || newTag === oldTag) return;
+
+
+
+      state.items.forEach(it => {
+
+        if (!Array.isArray(it.tags) || !it.tags.includes(oldTag)) return;
+
+        it.tags = Array.from(new Set(it.tags.map(t => t === oldTag ? newTag : t)));
+
+      });
+
+      state.categories.forEach(c => {
+
+        if (!Array.isArray(c.chips) || !c.chips.includes(oldTag)) return;
+
+        c.chips = Array.from(new Set(c.chips.map(ch => ch === oldTag ? newTag : ch)));
+
+      });
+
+      if (state.triStateFilters[oldTag]) {
+
+        state.triStateFilters[newTag] = state.triStateFilters[oldTag];
+
+        delete state.triStateFilters[oldTag];
+
+      }
+
+      state.savedPresets.forEach(p => {
+
+        if (p.filters && p.filters[oldTag]) {
+
+          p.filters[newTag] = p.filters[oldTag];
+
+          delete p.filters[oldTag];
+
+        }
+
+      });
+
+      const oldKey = oldTag.toLowerCase();
+
+      const newKey = newTag.toLowerCase();
+
+      if (state.tagFacets?.[oldKey]) {
+
+        state.tagFacets[newKey] = state.tagFacets[oldKey];
+
+        delete state.tagFacets[oldKey];
+
+      }
+
+      saveData();
+
+      renderFilterChips();
+
+      renderApp();
+
+      renderConsoleTags();
+
+      playSFX("lock");
+
+      showToast(`✏️ Renamed "${oldTag}" → "${newTag}"`);
+
+      maybeAutoPush(`Rename tag: ${oldTag} -> ${newTag}`);
+
+    }
+
+
+
+    function deleteTagGlobal(tag) {
+
+      if (!state.isOwnerUnlocked) return;
+
+      if (!window.confirm(`Remove "${tag}" from all cards and sidebar filters?`)) return;
+
+
+
+      state.items.forEach(it => {
+
+        if (Array.isArray(it.tags)) it.tags = it.tags.filter(t => t !== tag);
+
+      });
+
+      state.categories.forEach(c => {
+
+        if (Array.isArray(c.chips)) c.chips = c.chips.filter(ch => ch !== tag);
+
+      });
+
+      delete state.triStateFilters[tag];
+
+      state.savedPresets.forEach(p => {
+
+        if (p.filters) delete p.filters[tag];
+
+      });
+
+      if (state.tagFacets) delete state.tagFacets[tag.toLowerCase()];
+
+
+
+      saveData();
+
+      renderFilterChips();
+
+      renderApp();
+
+      renderConsoleTags();
+
+      playSFX("click");
+
+      showToast(`🗑️ Removed tag "${tag}" everywhere`);
+
+      maybeAutoPush(`Delete tag: ${tag}`);
+
+    }
+
+
+
+    function createCustomTagFromConsole(e) {
+
+      e.preventDefault();
+
+      if (!state.isOwnerUnlocked) return;
+
+      const nameEl = document.getElementById("con-new-tag-name");
+
+      const catId = document.getElementById("con-new-tag-cat").value;
+
+      const facetId = document.getElementById("con-new-tag-facet").value;
+
+      const tag = nameEl.value.trim();
+
+      if (!tag) return;
+
+
+
+      const cat = state.categories.find(c => c.id === catId);
+
+      if (cat) {
+
+        cat.chips = Array.isArray(cat.chips) ? cat.chips : [];
+
+        if (!cat.chips.includes(tag)) cat.chips.push(tag);
+
+      }
+
+      if (facetId) {
+
+        state.tagFacets = state.tagFacets || {};
+
+        state.tagFacets[tag.toLowerCase()] = facetId;
+
+        state.openFacets[facetId] = true;
+
+      }
+
+      nameEl.value = "";
+
+      saveData();
+
+      renderFilterChips();
+
+      renderConsoleTags();
+
+      playSFX("lock");
+
+      showToast(`🏷️ Added "${tag}"`);
+
+      maybeAutoPush(`Add custom tag: ${tag}`);
+
+    }
+
+
+
+    function renderConsoleSecurity() {
 
 
 
@@ -11392,6 +11909,8 @@
 
         ownerConfig: state.ownerConfig,
 
+        tagFacets: state.tagFacets,
+
         savedPresets: state.savedPresets,
 
         lockHistory: state.lockHistory,
@@ -11946,10 +12465,11 @@
 
       }
 
+       if (d.tagFacets && typeof d.tagFacets === "object") state.tagFacets = d.tagFacets;
+
       if (Array.isArray(d.savedPresets)) state.savedPresets = d.savedPresets;
 
       if (Array.isArray(d.lockHistory)) state.lockHistory = d.lockHistory;
-
       if (typeof d.scratchpad === "string") state.scratchpad = d.scratchpad;
 
     }
@@ -12249,6 +12769,8 @@
       state.items = JSON.parse(JSON.stringify(INITIAL_ITEMS));
 
       state.comments = [];
+
+      state.tagFacets = {};
 
       state.savedPresets = [];
 
